@@ -1,0 +1,34 @@
+{
+  "index_patterns": ["logs-*"],
+  "priority": 100,
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "refresh_interval": "1s"
+  },
+  "mappings": {
+    "properties": {
+      "@timestamp": { "type": "date", "format": "strict_date_optional_time||epoch_millis" },
+      "log_type": { "type": "keyword" },
+      "level": { "type": "keyword" },
+      "service": { "type": "keyword" },
+      "message": { "type": "text", "fields": { "keyword": { "type": "keyword", "ignore_above": 256 } } },
+      "order_id": { "type": "keyword" },
+      "user_id": { "type": "keyword" },
+      "product_id": { "type": "keyword" },
+      "payment_method": { "type": "keyword" },
+      "amount": { "type": "scaled_float", "scaling_factor": 100 },
+      "status_code": { "type": "integer" },
+      "response_time_ms": { "type": "integer" },
+      "event": { "type": "keyword" },
+      "fraud_score": { "type": "float" },
+      "client_ip": { "type": "ip" },
+      "file_id": { "type": "keyword" },
+      "ml_scored": { "type": "boolean" },
+      "ml_anomaly_score": { "type": "float" },
+      "ml_is_anomaly": { "type": "boolean" },
+      "ml_model_version": { "type": "keyword" },
+      "ml_scored_at": { "type": "date" }
+    }
+  }
+}

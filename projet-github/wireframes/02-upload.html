@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Wireframe — Upload</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f5f6f8;color:#1f2d3d}
+header{background:#1f2d3d;color:#fff;padding:14px 24px}nav a{color:#fff;margin-left:16px;text-decoration:none}main{padding:24px;max-width:1000px}
+.drop{border:2px dashed #1f6feb;background:#fff;border-radius:8px;padding:48px;text-align:center;color:#1f6feb}
+.progress{height:14px;background:#e5e9ef;border-radius:8px;overflow:hidden;margin:16px 0}.progress span{display:block;height:100%;width:65%;background:#1f6feb}
+.box{background:#fff;border:1px solid #d7dce3;border-radius:8px;padding:16px;margin-top:16px}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid #d7dce3;padding:8px;font-size:13px;text-align:left}th{background:#eef1f5}
+button{background:#1f6feb;color:#fff;border:0;padding:10px 16px;border-radius:6px}
+</style></head>
+<body>
+<header><strong>ELK Monitoring</strong><nav><a href="index.html">Accueil</a><a href="02-upload.html">Upload</a><a href="03-recherche.html">Recherche</a><a href="04-historique.html">Historique</a><a href="05-alertes.html">Alertes</a></nav></header>
+<main>
+<h2>Uploader un fichier de logs</h2>
+<div class="drop"><strong>Glisser-déposer un fichier ici</strong><br><small>CSV, JSON ou TXT — 100 Mo maximum</small><br><br><button>Parcourir</button></div>
+<div class="box">
+<h3>Transfert en cours : transactions_2026-10-27.csv</h3>
+<div class="progress"><span></span></div>
+<p>65 % — validation du format…</p>
+</div>
+<div class="box">
+<h3>Aperçu des 10 premières lignes</h3>
+<table><thead><tr><th>@timestamp</th><th>level</th><th>service</th><th>message</th></tr></thead><tbody>
+<tr><td>2026-10-27T14:32:10Z</td><td>ERROR</td><td>payment-api</td><td>Payment declined…</td></tr>
+<tr><td>2026-10-27T14:31:58Z</td><td>INFO</td><td>checkout</td><td>Order confirmed…</td></tr>
+<tr><td colspan="4">… 8 lignes supplémentaires</td></tr>
+</tbody></table>
+<p><button>Injecter dans Elasticsearch</button> <button>Annuler</button></p>
+</div>
+<div class="box">
+<h3>Fichiers récents</h3>
+<table><thead><tr><th>Nom</th><th>Date</th><th>Taille</th><th>Statut</th><th>Logs</th></tr></thead><tbody>
+<tr><td>transactions_2026-10-27.csv</td><td>27/10 14:32</td><td>200 Ko</td><td>indexed</td><td>1 500</td></tr>
+<tr><td>errors_2026-10-26.json</td><td>26/10 09:12</td><td>84 Ko</td><td>indexed</td><td>620</td></tr>
+</tbody></table>
+</div>
+</main>
+</body></html>

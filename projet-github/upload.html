@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Upload — ELK Monitoring{% endblock %}
+{% block content %}
+<h1 class="h3 mb-4">Uploader un fichier de logs</h1>
+
+<div id="dropzone" class="dropzone">
+  <strong>Glisser-déposer un fichier ici</strong>
+  <p class="small text-muted mb-2">CSV, JSON ou TXT — 100 Mo maximum</p>
+  <input type="file" id="file-input" accept=".csv,.json,.txt" class="form-control w-auto mx-auto">
+</div>
+
+<div class="card mt-3 d-none" id="progress-card">
+  <div class="card-body">
+    <h2 class="h6" id="progress-name">Transfert…</h2>
+    <div class="progress"><div class="progress-bar progress-bar-striped progress-bar-animated" id="progress-bar" style="width:0%"></div></div>
+    <p class="small text-muted mt-2" id="progress-status">0 %</p>
+  </div>
+</div>
+
+<div class="card mt-3 d-none" id="preview-card">
+  <div class="card-body">
+    <h2 class="h6">Aperçu des 10 premières lignes</h2>
+    <pre class="small bg-light p-2" id="preview-text"></pre>
+    <p class="small text-muted">Les numéros de carte sont masqués avant stockage.</p>
+  </div>
+</div>
+
+<div class="card mt-3">
+  <div class="card-body">
+    <h2 class="h6">Fichiers récents</h2>
+    <div class="table-responsive">
+      <table class="table table-sm mt-2">
+        <thead><tr><th>Nom</th><th>Date</th><th>Taille</th><th>Statut</th><th>Logs</th></tr></thead>
+        <tbody id="recent-files"><tr><td colspan="5" class="text-muted">Aucun fichier pour l'instant</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script>setupUpload(); loadFiles();</script>{% endblock %}

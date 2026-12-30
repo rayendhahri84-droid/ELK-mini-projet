@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Wireframe — Alertes</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f5f6f8;color:#1f2d3d}
+header{background:#1f2d3d;color:#fff;padding:14px 24px}nav a{color:#fff;margin-left:16px;text-decoration:none}main{padding:24px}
+.box{background:#fff;border:1px solid #d7dce3;border-radius:8px;padding:16px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #d7dce3;padding:8px;text-align:left}th{background:#eef1f5}
+button{background:#1f6feb;color:#fff;border:0;padding:8px 14px;border-radius:6px}.crit{color:#d11}.ok{color:#187}
+</style></head>
+<body>
+<header><strong>ELK Monitoring</strong><nav><a href="index.html">Accueil</a><a href="02-upload.html">Upload</a><a href="03-recherche.html">Recherche</a><a href="04-historique.html">Historique</a><a href="05-alertes.html">Alertes</a></nav></header>
+<main>
+<h2>Module G — Alerting</h2>
+<div class="grid">
+<div class="box">
+<h3>Règles d'alerte</h3>
+<table><thead><tr><th>Nom</th><th>Seuil</th><th>Fenêtre</th><th>Gravité</th><th>Active</th></tr></thead><tbody>
+<tr><td>payment_error_spike</td><td>&gt; 20</td><td>5 min</td><td><span class="crit">critical</span></td><td>✓</td></tr>
+<tr><td>high_fraud_score</td><td>&gt; 0.8</td><td>10 min</td><td>warning</td><td>✓</td></tr>
+<tr><td>api_slowdown</td><td>&gt; 1000 ms</td><td>5 min</td><td>warning</td><td>✗</td></tr>
+</tbody></table>
+<p><button>+ Nouvelle règle</button></p>
+</div>
+<div class="box">
+<h3>Canaux de notification</h3>
+<p>Email : <code>devops@entreprise.fr</code></p>
+<p>Webhook : <code>https://hooks.slack.com/…</code></p>
+<p>Cooldown global : <code>900 s</code></p>
+<p>File d'attente Redis : <code>alert:queue</code> — <span class="ok">0 en attente</span></p>
+</div>
+</div>
+<div class="box">
+<h3>Alertes déclenchées</h3>
+<table><thead><tr><th>Date</th><th>Règle</th><th>Comptage</th><th>Gravité</th><th>Notification</th></tr></thead><tbody>
+<tr><td>27/10 14:33</td><td>payment_error_spike</td><td>27</td><td><span class="crit">critical</span></td><td>✓ email + webhook</td></tr>
+<tr><td>27/10 10:12</td><td>high_fraud_score</td><td>9</td><td>warning</td><td>✓ email</td></tr>
+</tbody></table>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Kibana — ELK Monitoring{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <div><h1 class="h3 mb-1">Dashboard Kibana</h1><p class="small text-muted mb-0">5 visualisations intégrées par iframe.</p></div>
+  <a href="http://localhost:5601/app/dashboards#/view/elk-commerce" target="_blank" class="btn btn-sm btn-outline-primary">Ouvrir dans un nouvel onglet</a>
+</div>
+<div class="ratio ratio-16x9">
+  <iframe src="http://localhost:5601/app/dashboards#/view/elk-commerce?embed=true" title="Dashboard Kibana" class="border rounded" allowfullscreen></iframe>
+</div>
+{% endblock %}

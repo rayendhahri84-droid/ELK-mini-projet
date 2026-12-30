@@ -1,0 +1,114 @@
+openapi: 3.0.3
+info:
+  title: ELK E-Commerce Monitoring API
+  version: 1.0.0
+  description: Documentation Swagger des routes realisees aux Sprints 3 a 5.
+servers:
+  - url: http://localhost:8000
+paths:
+  /health:
+    get:
+      summary: Etat de sante du conteneur webapp
+      responses:
+        '200': {description: healthy}
+  /api/v1/upload:
+    post:
+      summary: Deposser un fichier CSV, JSON ou TXT (max 100 Mo)
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file: {type: string, format: binary}
+      responses:
+        '202': {description: 'fichier accepte, apercu renvoye ; logs enregistres dans MongoDB (status, log_count, error_count)'}
+        '400': {description: extension invalide ou fichier vide}
+        '413': {description: fichier trop volumineux}
+  /api/v1/logs:
+    get:
+      summary: Rechercher des logs (q, level, service, from, to, page, size)
+      parameters:
+        - {name: q, in: query, schema: {type: string}}
+        - {name: level, in: query, schema: {type: string, enum: [INFO, WARN, ERROR]}}
+        - {name: service, in: query, schema: {type: string}}
+        - {name: from, in: query, schema: {type: string, format: date}}
+        - {name: to, in: query, schema: {type: string, format: date}}
+        - {name: page, in: query, schema: {type: integer, default: 1}}
+        - {name: size, in: query, schema: {type: integer, default: 50}}
+      responses:
+        '200': {description: resultats pagines et total}
+  /api/v1/logs/{id}:
+    get:
+      summary: Detail d'un log
+      parameters: [{name: id, in: path, required: true, schema: {type: string}}]
+      responses:
+        '200': {description: document Elasticsearch}
+        '404': {description: introuvable}
+  /api/v1/files:
+    get:
+      summary: Liste des fichiers uploades (MongoDB)
+      responses: {'200': {description: liste}}
+  /api/v1/mongo/logs:
+    get:
+      summary: Logs enregistres dans MongoDB (collection logs)
+      parameters:
+        - {name: file_id, in: query, schema: {type: string}, description: id du fichier (collection files)}
+        - {name: level, in: query, schema: {type: string}}
+        - {name: service, in: query, schema: {type: string}}
+        - {name: q, in: query, schema: {type: string}, description: texte contenu dans le message}
+        - {name: page, in: query, schema: {type: integer, default: 1}}
+        - {name: size, in: query, schema: {type: integer, default: 50, maximum: 500}}
+      responses:
+        '200': {description: 'total, page, size, results'}
+        '400': {description: file_id invalide}
+        '503': {description: MongoDB indisponible}
+  /api/v1/searches:
+    get:
+      summary: Historique des recherches (MongoDB)
+      responses: {'200': {description: liste}}
+  /api/v1/stats:
+    get:
+      summary: 4 KPI de la page d'accueil
+      responses: {'200': {description: total_logs, logs_today, logs_error, files}}
+  /api/v1/register:
+    post:
+      summary: Creer un utilisateur (admin, analyste, metier)
+      responses: {'201': {description: cree}, '409': {description: existe deja}}
+  /api/v1/login:
+    post:
+      summary: Se connecter et obtenir un token de session Redis (1 h)
+      responses: {'200': {description: token, role}, '401': {description: identifiants invalides}}
+  /api/v1/logout:
+    post:
+      summary: Supprimer la session Redis
+      responses: {'200': {description: deconnecte}}
+  /api/v1/me:
+    get:
+      summary: Utilisateur courant
+      security: [{bearerAuth: []}]
+      responses: {'200': {description: username et role}, '401': {description: non authentifie}}
+  /api/v1/alert-rules:
+    get:
+      summary: Liste des regles d'alerte
+      responses: {'200': {description: liste}}
+    post:
+      summary: Creer une regle (name, query, threshold, window_minutes, severity)
+      responses: {'201': {description: cree}}
+  /api/v1/alert-rules/{name}:
+    patch:
+      summary: Activer/desactiver une regle
+      parameters: [{name: name, in: path, required: true, schema: {type: string}}]
+      responses: {'200': {description: etat mis a jour}}
+  /api/v1/alerts:
+    get:
+      summary: Alertes declenchees
+      responses: {'200': {description: liste}}
+  /api/v1/live/stats:
+    get:
+      summary: Compteur du flux temps reel
+      responses: {'200': {description: logs_pushed, interval_seconds}}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer}

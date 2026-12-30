@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Wireframe — Historique</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f5f6f8;color:#1f2d3d}
+header{background:#1f2d3d;color:#fff;padding:14px 24px}nav a{color:#fff;margin-left:16px;text-decoration:none}main{padding:24px;max-width:1000px}
+.tabs{margin-bottom:12px}.tabs button{background:#e5e9ef;border:0;padding:10px 18px;border-radius:6px 6px 0 0}
+.tabs button.active{background:#fff;font-weight:bold}
+.box{background:#fff;border:1px solid #d7dce3;border-radius:8px;padding:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #d7dce3;padding:8px;text-align:left}th{background:#eef1f5}
+</style></head>
+<body>
+<header><strong>ELK Monitoring</strong><nav><a href="index.html">Accueil</a><a href="02-upload.html">Upload</a><a href="03-recherche.html">Recherche</a><a href="04-historique.html">Historique</a><a href="05-alertes.html">Alertes</a></nav></header>
+<main>
+<h2>Historique</h2>
+<div class="tabs"><button class="active">Recherches</button><button>Uploads</button></div>
+<div class="box">
+<h3>Mes recherches récentes</h3>
+<table><thead><tr><th>Date</th><th>Requête</th><th>Filtres</th><th>Résultats</th><th>Action</th></tr></thead><tbody>
+<tr><td>27/10 14:35</td><td>timeout</td><td>ERROR, payment-api</td><td>42</td><td><a href="#">Relancer</a></td></tr>
+<tr><td>27/10 11:08</td><td>fraud_score &gt; 0.8</td><td>7 derniers jours</td><td>7</td><td><a href="#">Relancer</a></td></tr>
+<tr><td>26/10 16:42</td><td>abandon</td><td>cart-api</td><td>128</td><td><a href="#">Relancer</a></td></tr>
+</tbody></table>
+</div>
+<div class="box">
+<h3>Mes fichiers uploadés</h3>
+<table><thead><tr><th>Nom</th><th>Date</th><th>Taille</th><th>Statut</th><th>Logs</th></tr></thead><tbody>
+<tr><td>transactions_2026-10-27.csv</td><td>27/10 14:32</td><td>200 Ko</td><td>indexed</td><td>1 500</td></tr>
+<tr><td>errors_2026-10-26.json</td><td>26/10 09:12</td><td>84 Ko</td><td>indexed</td><td>620</td></tr>
+</tbody></table>
+</div>
+</main>
+</body></html>

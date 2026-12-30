@@ -1,0 +1,2096 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R] /Count 49 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4754 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 24 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 696.0 Tm (ELK E-Commerce Monitoring) Tj ET
+BT /F2 15 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 655.0 Tm (Livrables complets S1 a S6 - Projet termine) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 621.0 Tm (Dhahri Rayen - depot local : ChaProjects/ELK-Mini-Projet - commit 06d0363) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 609.0 m 543 609.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 564.0 Tm (Comment lire ce PDF) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 547.0 Tm (Ce document regroupe tous les livrables produits jusqu'ici : Sprint 1 \(analyse\), Sprint 2) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 531.0 Tm (\(infrastructure\), Sprint 3 \(backend\), Sprint 4 \(frontend et Kibana\), Sprint 5 \(fonctionnalites) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (avancees\) et Sprint 6 \(tests et finalisation\). Rien n'est efface : le PDF est cumulatif et) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 499.0 Tm (grandit a chaque tache terminee. Chaque chapitre correspond a des tickets Jira passes en Done) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 483.0 Tm (et explique ce qui a ete fait, pourquoi, et comment le verifier.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 461.5 Tm (===== SPRINT 1 - ANALYSE ET CONCEPTION - ELK-3 a ELK-8 - TERMINE \(chapitres 0 a 6\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 446.0 Tm (Chapitre 0 - Mode d'emploi : ou sont les fichiers, ce que contient chaque document et ce qu'il) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 430.5 Tm (reste a faire hors de notre portee.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 415.0 Tm (Chapitre 1 - Scenario A et depot : pourquoi ce scenario et comment publier le depot sur GitHub.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 399.5 Tm (Chapitre 2 - Analyse Fonctionnelle : besoins F01 a F20, donnees, planning, recette et risques.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 384.0 Tm (Chapitre 3 - Acteurs et regles : utilisateurs, user stories, regles metier et cas d'utilisation.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 368.5 Tm (Chapitre 4 - Architecture C4 : vues contexte, conteneurs, composants et deploiement Docker.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 353.0 Tm (Chapitre 5 - Sequences et donnees : flux upload/recherche/alerting, mapping Elasticsearch, MongoDB) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 337.5 Tm (et Redis.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 322.0 Tm (Chapitre 6 - Wireframes et validation : les 5 ecrans, la grille de controle et le point a faire) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 306.5 Tm (signer.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 291.0 Tm (===== SPRINT 2 - SETUP ET INFRASTRUCTURE - ELK-10 a ELK-15 - TERMINE \(chapitre 7\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 275.5 Tm (Chapitre 7 - docker-compose, Flask, Logstash, Faker, template Elasticsearch et index pattern) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 260.0 Tm (Kibana.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 244.5 Tm (===== SPRINT 3 - BACKEND - ELK-17 a ELK-22 - TERMINE \(chapitre 8\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 229.0 Tm (Chapitre 8 - connexions ES/MongoDB/Redis, routes /upload et /search, API REST et pipelines) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 213.5 Tm (CSV/JSON.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 198.0 Tm (===== SPRINT 4 - FRONTEND ET KIBANA - ELK-24 a ELK-29 - TERMINE \(chapitre 9\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 182.5 Tm (Chapitre 9 - pages Bootstrap/Chart.js, upload, recherche, dashboard Kibana exporte et responsive.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 167.0 Tm (===== SPRINT 5 - FONCTIONNALITES AVANCEES - ELK-31 a ELK-36 - TERMINE \(chapitre 10\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 151.5 Tm (Chapitre 10 - authentification Redis, Swagger, regles d'alerte, worker, WebSocket et page Live) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 136.0 Tm (Logs.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 120.5 Tm (===== SPRINT 6 - TESTS ET FINALISATION - ELK-38 a ELK-41 - TERMINE \(chapitres 11 a 13\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 105.0 Tm (Chapitre 11 - 16 tests pytest, documentation technique et nettoyage.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 89.5 Tm (Chapitre 12 - 15 slides de soutenance et plan de demonstration 20 minutes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 74.0 Tm (Chapitre 13 - checklist de rendu final.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 1196 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 777.5 Tm (===== ANNEXE POUR LA SOUTENANCE \(chapitre 14\) =====) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 762.0 Tm (Chapitre 14 - Guide du professeur : 20 questions frequentes avec des reponses courtes a dire a) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 58 746.5 Tm (l'oral.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 713.5 Tm (Avertissements importants) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 697.0 Tm (- Le depot GitHub distant n'est pas cree : le depot local existe et le push reste a faire avec) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 681.5 Tm (vos identifiants.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 666.0 Tm (- Les maquettes sont livre en HTML importable dans Figma, pas en fichier .fig natif.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 650.5 Tm (- La signature de validation de l'encadrant est une etape externe, preparee dans le dossier de) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 635.0 Tm (validation.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 938 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (PARTIE 1 - SPRINT 1 \(TERMINE\)) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Analyse et conception) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (Tickets ELK-3 a ELK-8 : 6 stories passees en Done, 25 story points. Chapitres 0 a 6 :) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (scenario A, analyse fonctionnelle et non fonctionnelle, acteurs et user stories,) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (architecture C4, sequences et modeles de donnees, 5 wireframes et dossier de) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 498.0 Tm (validation. Ce sprint est conserve dans le PDF : rien n'est efface.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 4200 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 0 - Scenario retemu et depot Git) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre pose le choix du scenario A et decrit le depot local. Il sert de point de depart :) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (sans scenario clair, les besoins et l'architecture n'auraient pas de cadre concret.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (00 - Scénario retenu et dépôt Git) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 640.0 Tm (Décision) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 618.5 Tm (Le **scénario A \(plateforme e-commerce\)** est retenu.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 588.5 Tm (Justification) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 564.0 Tm (Critère | Scénario A) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 535.0 Tm (Volume de logs | Plusieurs milliers de commandes/jour, donc volume réaliste pour Elasticsearch) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 520.5 Tm (Variété des logs | Transactions, erreurs applicatives, navigation, performance, fraude) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 506.0 Tm (Indicateurs métier | Taux de conversion, abandon de panier, temps de traitement, erreurs par) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 491.5 Tm (service) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 477.0 Tm (Cas d'alerting | Pic d'erreurs de paiement : règle simple et démontrable) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 462.5 Tm (Faisabilité | Données simulées par Faker, aucun paiement réel) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 438.0 Tm (Les scénarios B \(monitoring infrastructure simple\) et C \(logs applicatifs génériques\) sont écartés) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 422.5 Tm (: ils produisent moins de variété et manquent de KPI métier parlants pour le responsable métier.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 392.5 Tm (Périmètre) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 371.0 Tm (**Inclus** : transactions, erreurs, comportement utilisateur, performance, fraude.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 350.5 Tm (**Hors périmètre** : connexion à une vraie plateforme de vente, facturation réelle, déploiement en) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 335.0 Tm (production. Les logs sont générés par un script Python avec Faker.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 305.0 Tm (Dépôt Git) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 283.5 Tm (- Dépôt local créé : `ChaProjects/ELK-Mini-Projet`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 268.0 Tm (- Branche principale : `main`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 252.5 Tm (- Fichiers versionnés : `README.md`, `.gitignore`, `.env.example`, `docs/`, `wireframes/`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 237.0 Tm (- Secrets exclus : `.env` est ignoré ; seul `.env.example` est versionné) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 208.5 Tm (Publication à faire par l'auteur) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 186.5 Tm (cd ChaProjects/ELK-Mini-Projet) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 176.5 Tm (git remote add origin https://github.com/<compte>/elk-ecommerce-monitoring.git) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 166.5 Tm (git branch -M main) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 156.5 Tm (git push -u origin main) Tj ET
+BT /F2 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 134.0 Tm (Le remote GitHub n'est pas encore configuré : aucun identifiant GitHub n'était disponible lors de) Tj ET
+BT /F2 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 118.5 Tm (la production de ce livrable.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 88.5 Tm (Statut) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 67.0 Tm (- [x] Scénario choisi et justifié) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 4) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 404 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 777.5 Tm (- [x] Structure du dépôt local créée) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 762.0 Tm (- [ ] Remote GitHub configuré et premier push effectué \(action utilisateur\)) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Length 4413 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 1 - Analyse fonctionnelle et non fonctionnelle) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (C'est le document central du Sprint 1. Il reprend le cahier des charges, precise les 20) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (exigences fonctionnelles, les exigences non fonctionnelles, les contraintes, les KPI, le) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 697.0 Tm (planning, les criteres de recette et les risques. Il sert de reference pour tous les sprints) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 681.0 Tm (suivants.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 674.0 m 543 674.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 639.0 Tm (01 - Analyse fonctionnelle et non fonctionnelle) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 617.5 Tm (*Mini-projet ELK - Scénario A : plateforme e-commerce monitoring*) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 597.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 567.0 Tm (1. Présentation du projet) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 537.5 Tm (1.1 Contexte) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 516.0 Tm (Les systèmes d'information produisent un très grand nombre de logs : applications web, bases de) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 500.5 Tm (données, API, serveurs, reverse proxy. Ces logs constituent une source d'information majeure pour) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 485.0 Tm (détecter les incidents, analyser les performances, assurer la sécurité et suivre l'activité métier.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 464.5 Tm (Dans l'entreprise cible, les logs sont aujourd'hui dispersés sur plusieurs serveurs. La recherche) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 449.0 Tm (manuelle dans les fichiers texte fait perdre du temps, il n'existe pas d'alerting automatique et) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 433.5 Tm (aucune visualisation des tendances n'est disponible.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 405.0 Tm (1.2 Problématique) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 380.5 Tm (Symptôme | Conséquence) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 366.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 351.5 Tm (Logs répartis sur plusieurs machines | Aucune vue centralisée) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 337.0 Tm (Recherche manuelle \(`grep`, `tail`\) | Diagnostic lent, erreur humaine) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 322.5 Tm (Absence d'alerting | Incident détecté tardivement par les utilisateurs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 308.0 Tm (Absence de tableaux de bord | Aucune tendance ni KPI métier) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 293.5 Tm (Déploiement non standardisé | Environnements de dev/prod divergents) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 261.0 Tm (1.3 Objectif) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 239.5 Tm (Concevoir et déployer une plateforme qui :) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 219.0 Tm (1. centralise la collecte des logs,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 203.5 Tm (2. les indexe pour une recherche rapide \(objectif : moins de 2 s\),) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 188.0 Tm (3. propose des visualisations métier et techniques,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 172.5 Tm (4. offre une interface web simple pour les équipes techniques et métiers,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 157.0 Tm (5. se déploie facilement par conteneurisation \(`docker compose up`\).) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 128.5 Tm (1.4 Périmètre et scénario retenu) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 107.0 Tm (Le **scénario A \(e-commerce\)** est retenu : la plateforme traite plusieurs milliers de commandes) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 91.5 Tm (par jour. Il génère des logs variés et volumineux, des indicateurs métier clairs et un cas) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 76.0 Tm (d'alerting concret : le pic d'erreurs de paiement.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 6) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 4999 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 777.5 Tm (**Types de logs traités**) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 757.0 Tm (- Transactions : paiements, commandes, remboursements ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 741.5 Tm (- Erreurs applicatives : codes 404, 500, timeouts ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 726.0 Tm (- Comportement utilisateur : navigation, ajouts au panier, abandons ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 710.5 Tm (- Performance : temps de réponse API, latence base de données ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 695.0 Tm (- Fraude : tentatives de paiement suspectes, bots.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 674.5 Tm (**Hors périmètre**) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 654.0 Tm (- Connexion à une vraie plateforme de vente \(les logs sont simulés avec Faker\) ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 638.5 Tm (- Facturation réelle et déploiement en production réelle.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 618.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 588.0 Tm (2. Acteurs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 563.5 Tm (Acteur | Rôle | Responsabilités principales) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 534.5 Tm (Administrateur technique | Administration | Utilisateurs, rôles, règles d'alerte, configuration) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 520.0 Tm (de la plateforme) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 505.5 Tm (Analyste / DevOps | Exploitation | Upload, recherche, diagnostic, réception des alertes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 491.0 Tm (Responsable métier | Pilotage | Consultation des tableaux de bord et KPI) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 476.5 Tm (Système d'alerting | Acteur secondaire | Évaluation des règles et notifications email / webhook) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 452.0 Tm (Le détail des acteurs, user stories, règles métier et cas d'utilisation figure dans) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 436.5 Tm (`02-acteurs-user-stories-regles-cas.md`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 416.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 386.0 Tm (3. Besoins fonctionnels) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 364.5 Tm (Priorité : **M** = obligatoire \(niveau de base, 15/20\), **A** = avancé \(jusqu'à 20/20\), **S** =) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 349.0 Tm (souhaitable.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 325.5 Tm (Réf. | Exigence | Prio.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 311.0 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 296.5 Tm (F01 | Uploader des fichiers CSV, JSON ou TXT avec glisser-déposer, limite configurable \(100 Mo\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 282.0 Tm (et barre de progression | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 267.5 Tm (F02 | Valider le format et le contenu \(extension, colonnes CSV, syntaxe JSON\) avec messages) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 253.0 Tm (d'erreur clairs | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 238.5 Tm (F03 | Prévisualiser les 10 premières lignes avant injection | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 224.0 Tm (F04 | Déposer le fichier dans le dossier surveillé par Logstash et suivre le statut d'ingestion) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 209.5 Tm (| M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 195.0 Tm (F05 | Lister les fichiers uploadés \(nom, date, taille, statut, nombre de logs\) avec tri,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 180.5 Tm (pagination et filtres | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 166.0 Tm (F06 | Stocker les métadonnées des fichiers et l'historique des uploads dans MongoDB | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 151.5 Tm (F07 | Configurer Elasticsearch : index template `logs-*` avec mapping adapté \(date, keyword,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 137.0 Tm (text, ip\) | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 122.5 Tm (F08 | Créer au moins 2 pipelines Logstash \(CSV et JSON\) avec filtres, enrichissement et gestion) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 108.0 Tm (des erreurs | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 93.5 Tm (F09 | Créer au moins 3 visualisations Kibana et 1 dashboard exportable en JSON | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 79.0 Tm (F10 | Page d'accueil : nombre total de logs, logs du jour, logs en erreur, nombre de fichiers,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 64.5 Tm (graphiques | M) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 7) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Length 5640 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 778.5 Tm (F11 | Recherche texte libre avec filtres \(niveau, service, plage de dates\) et réinitialisation |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 764.0 Tm (M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 749.5 Tm (F12 | Résultats en tableau \(date, niveau, service, message\), pagination à 50, tri, détail,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 735.0 Tm (export CSV | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 720.5 Tm (F13 | Sauvegarder l'historique des recherches dans MongoDB et le consulter dans une page dédiée) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 706.0 Tm (| M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 691.5 Tm (F14 | API REST : `/api/v1/logs`, `/logs/:id`, `/files`, `/stats` | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 677.0 Tm (F15 | Interface responsive \(desktop, tablette, mobile\) avec navigation et footer | M) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 662.5 Tm (F16 | Authentification et rôles \(admin, analyste\) | S) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 648.0 Tm (F17 | Cache Redis des requêtes Elasticsearch et limitation du nombre de requêtes | S) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 633.5 Tm (F18 | Documentation de l'API avec Swagger / OpenAPI | S) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 619.0 Tm (F19 | Module G - Alerting : règles \(seuil, regex, fenêtre, gravité\), worker, cooldown,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 604.5 Tm (notifications email et webhook, tableau de bord | A) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 590.0 Tm (F20 | Module H - Temps réel : WebSocket, compteurs live, page Live Logs avec pause et filtre,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 575.5 Tm (alertes visuelles | A) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 543.0 Tm (3.1 Règles métier associées) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 521.5 Tm (1. Taille maximale d'un fichier : 100 Mo \(configurable par `MAX_UPLOAD_MB`\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 506.0 Tm (2. Un CSV doit contenir au moins `@timestamp`, `level`, `service`, `message`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 490.5 Tm (3. Une ligne invalide est ignorée et comptée dans `error_count`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 475.0 Tm (4. Un JSON doit être un objet ou un tableau d'objets valide.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 459.5 Tm (5. Aucun numéro de carte bancaire ne doit être stocké \(PCI-DSS\) : masquage à l'upload.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 444.0 Tm (6. Les IP et identifiants utilisateurs sont des données personnelles \(RGPD\) : rétention) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 428.5 Tm (documentée.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 413.0 Tm (7. Une règle d'alerte respecte un cooldown avant nouvelle notification.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 397.5 Tm (8. Statuts d'un fichier : `uploaded` -> `processing` -> `indexed` | `error`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 382.0 Tm (9. Les rôles sont `admin` et `analyste` ; le responsable métier est en lecture seule.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 361.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 331.5 Tm (4. Besoins non fonctionnels) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 307.0 Tm (Critère | Exigence | Vérification) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 292.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 278.0 Tm (Performance | Logs visibles dans Elasticsearch en < 10 s après upload ; recherche < 2 s |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 263.5 Tm (Chronomètre sur 3 uploads et 10 recherches) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 249.0 Tm (Scalabilité | Services indépendants, worker d'alerting séparé, ajout possible de n?uds ES |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 234.5 Tm (`docker compose scale` et configuration ES) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 220.0 Tm (Disponibilité | Healthchecks Docker, redémarrage automatique, volumes de persistance | `docker) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 205.5 Tm (compose ps`, redémarrage simulé) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 191.0 Tm (Fiabilité | Gestion des erreurs de parsing, relance des webhooks, messages explicites | Fichiers) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 176.5 Tm (corrompus et webhook indisponible) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 162.0 Tm (Sécurité | Secrets dans `.env`, validation des fichiers, pas de PAN \(PCI-DSS\), RGPD | Revue du) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 147.5 Tm (`.env.example`, tests de regex) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 133.0 Tm (Maintenabilité | Code commenté, tests unitaires > 70 %, README à jour, Git | `pytest --cov`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 118.5 Tm (revue README) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 104.0 Tm (Portabilité | `docker compose up`, configuration par variables d'environnement | Test sur) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 89.5 Tm (machine vierge) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 75.0 Tm (Utilisabilité | Interface claire et responsive, retour visuel upload/recherche | Tests) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 60.5 Tm (desktop/tablette/mobile) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 8) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Length 4789 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 778.5 Tm (Observabilité | Logs applicatifs structurés et endpoint `/health` | `curl /health`) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 746.0 Tm (4.1 Sécurité et conformité) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 724.5 Tm (- Les secrets \(mots de passe Elasticsearch, MongoDB, `SECRET_KEY`\) ne sont jamais versionnés :) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 709.0 Tm (seul `.env.example` est commité.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 693.5 Tm (- La validation d'upload bloque les extensions non autorisées et les fichiers trop volumineux) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 678.0 Tm (avant écriture disque.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 662.5 Tm (- Une regex de masquage des numéros de carte est appliquée avant indexation \(PCI-DSS\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 647.0 Tm (- Les champs `client_ip` et `user_id` font l'objet d'une politique de rétention et sont) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 631.5 Tm (documentés comme données personnelles \(RGPD\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 611.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 581.0 Tm (5. Contraintes techniques) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 556.5 Tm (Domaine | Technologie imposée) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 542.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 527.5 Tm (Stack ELK | Elasticsearch 8.x, Logstash 8.x, Kibana 8.x) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 513.0 Tm (Conteneurisation | Docker 24.x, Docker Compose 2.x pour tous les services) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 498.5 Tm (Web | Flask 3.x \(Flask-RESTful, Flask-Login, Jinja2\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 484.0 Tm (NoSQL | MongoDB 7.x \(métadonnées, historique, configurations\), Redis 7.x \(cache, sessions, file) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 469.5 Tm (d'attente\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 455.0 Tm (Frontend | HTML5, CSS3, JavaScript, Bootstrap 5, Chart.js, DataTables.js) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 440.5 Tm (Optionnel | Nginx, Filebeat) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 426.0 Tm (Autres | Dockerfile `python:3.11-slim` exposant le port 8000, `.env.example` sans secrets, dépôt) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 411.5 Tm (GitHub partagé avec l'encadrant) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 387.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 357.0 Tm (6. Architecture générale) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 335.5 Tm (Neuf services dans un même réseau Docker `bridge` :) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 312.0 Tm (Service | Rôle) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 297.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 283.0 Tm (webapp \(Flask\) | Interface web, API REST, validation et upload) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 268.5 Tm (logstash | Ingestion, transformation, envoi vers Elasticsearch) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 254.0 Tm (elasticsearch | Indexation et recherche) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 239.5 Tm (kibana | Visualisations et tableaux de bord) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 225.0 Tm (mongodb | Métadonnées, historique des recherches, règles d'alerte) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 210.5 Tm (redis | Cache, sessions, file d'attente, limitation de débit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 196.0 Tm (worker d'alerting | Évaluation périodique et notifications \(module G\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 181.5 Tm (nginx \(optionnel\) | Reverse proxy) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 157.0 Tm (**Flux principal** : l'utilisateur dépose un fichier dans la webapp, qui le valide, l'enregistre) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 141.5 Tm (dans le dossier surveillé et ses métadonnées dans MongoDB. Logstash lit le fichier, le transforme) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 126.0 Tm (et l'envoie à Elasticsearch. L'utilisateur consulte ensuite les logs via la recherche ou Kibana.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 105.5 Tm (Le détail des diagrammes C4, de déploiement et de séquence figure dans `03-architecture-c4.md` et) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 90.0 Tm (`04-sequences-et-modeles-donnees.md`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 69.5 Tm (---) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 9) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Length 4415 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 774.0 Tm (7. Données et indicateurs) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 744.5 Tm (7.1 Champs principaux des logs) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 723.0 Tm (`@timestamp`, `log_type`, `level`, `service`, `message`, `order_id`, `user_id`, `product_id`,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 707.5 Tm (`payment_method`, `amount`, `status_code`, `response_time_ms`, `event`, `fraud_score`, `client_ip`,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 692.0 Tm (`file_id`.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 663.5 Tm (7.2 KPI suivis) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 642.0 Tm (- Taux de conversion ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 626.5 Tm (- Taux d'abandon de panier ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 611.0 Tm (- Temps moyen de traitement des commandes ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 595.5 Tm (- Nombre d'erreurs par service ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 580.0 Tm (- Détection des pics de trafic.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 551.5 Tm (7.3 Cas d'usage prioritaires) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 530.0 Tm (1. Alerter l'équipe technique en cas de pic d'erreurs de paiement ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 514.5 Tm (2. Analyser les parcours utilisateurs ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 499.0 Tm (3. Identifier les produits générant le plus d'erreurs.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 478.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 448.5 Tm (8. Livrables) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 427.0 Tm (- Code source complet \(dépôt Git\) ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 411.5 Tm (- Analyse fonctionnelle et non fonctionnelle \(5 à 8 pages\) - **ce document** ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 396.0 Tm (- Architecture technique \(8 à 12 pages\) et maquettes \(5 pages minimum\) ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 380.5 Tm (- Documentation technique PDF \(15 à 25 pages\) ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 365.0 Tm (- Vidéo de démonstration ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 349.5 Tm (- Slides de présentation \(15 à 20\) ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 334.0 Tm (- README complet et `.env.example` ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 318.5 Tm (- Script de génération de données de test ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 303.0 Tm (- Exports Kibana \(dashboards et visualisations\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 282.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 252.5 Tm (9. Planning) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 231.0 Tm (Le projet est découpé en 6 phases d'une semaine, chacune se terminant par un jalon validé.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 207.5 Tm (Phase | Dates | Tâches principales | Jalon) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 193.0 Tm (--- | --- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 178.5 Tm (S1 | 26/10 - 01/11 | Analyse, C4, séquences, modèles de données, wireframes | Architecture) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 164.0 Tm (validée par l'encadrant) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 149.5 Tm (S2 | 02/11 - 08/11 | Docker Compose, Flask, Faker, premières données | Données visibles dans) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 135.0 Tm (Kibana) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 120.5 Tm (S3 | 09/11 - 15/11 | Index template, pipelines, `/upload`, `/search`, API | Upload CSV < 10 s,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 106.0 Tm (recherche OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 91.5 Tm (S4 | 16/11 - 22/11 | Frontend, recherche, Kibana, début auth | Pages sans erreur JavaScript) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 77.0 Tm (S5 | 23/11 - 29/11 | Auth, cache, Swagger, modules G et H | Gel des fonctionnalités) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 62.5 Tm (S6 | 30/11 - 06/12 | Tests, documentation, slides, vidéo, nettoyage | Rendu du projet) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 10) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Length 3159 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 777.5 Tm (En cas de retard : priorité au niveau obligatoire, puis module G, puis module H.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 757.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 727.0 Tm (10. Critères de recette) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 705.5 Tm (1. `docker compose up` démarre tous les services sans erreur.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 690.0 Tm (2. L'upload d'un CSV réussit et les logs apparaissent dans Elasticsearch en moins de 10 secondes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 674.5 Tm (3. Une recherche avec filtres retourne des résultats corrects.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 659.0 Tm (4. Les métadonnées des fichiers sont présentes dans MongoDB.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 643.5 Tm (5. Le dashboard Kibana affiche les données et a été exporté.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 628.0 Tm (6. Toutes les pages sont accessibles, responsive et sans erreur JavaScript.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 612.5 Tm (7. Au moins 2 modules avancés fonctionnent en démonstration.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 597.0 Tm (8. Le projet démarre sur une machine vierge en suivant le README.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 576.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 546.5 Tm (11. Risques) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 522.0 Tm (Risque | Solution prévue) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 507.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 493.0 Tm (Elasticsearch consomme trop de mémoire | Limiter le heap dans le `docker-compose`, prévoir 4 Go) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 478.5 Tm (de RAM pour Docker) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 464.0 Tm (Retard sur les modules avancés | Prioriser le module G, réduire le module H si nécessaire) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 449.5 Tm (Architecture trop complexe | Validation par l'encadrant dès la fin de S1) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 435.0 Tm (Données de test peu réalistes | Script Faker avec erreurs, fraude et pics de trafic) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 410.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 380.5 Tm (12. Synthèse) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 359.0 Tm (Le scénario A apporte un cadre concret : des logs variés, des KPI métier et un cas d'alerting) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 343.5 Tm (démontrable. Les exigences obligatoires couvrent l'ensemble de la chaîne upload -> indexation ->) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 328.0 Tm (recherche -> visualisation. Les modules G \(alerting\) et H \(temps réel\) constituent le niveau avancé,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 312.5 Tm (traité après le gel des fonctionnalités de base.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 11) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Length 4478 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 2 - Acteurs, user stories, regles et cas d'utilisation) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre traduit les besoins en points de vue utilisateur. Les user stories avec criteres) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (d'acceptation permettront de verifier chaque ticket des sprints 2 a 5.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (02 - Acteurs, user stories, règles métier et cas d'utilisation) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 640.0 Tm (1. Acteurs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 615.5 Tm (Acteur | Rôle | Responsabilités) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 601.0 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 586.5 Tm (Administrateur technique | Gestion de la plateforme | Comptes et rôles, règles d'alerte,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 572.0 Tm (configuration Elasticsearch/Logstash, supervision) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 557.5 Tm (Analyste / DevOps | Exploitation des logs | Upload de fichiers, recherche, diagnostic) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 543.0 Tm (d'incidents, réception des alertes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 528.5 Tm (Responsable métier | Pilotage | Consultation des tableaux de bord et KPI : conversion, abandon,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 514.0 Tm (erreurs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 499.5 Tm (Système d'alerting | Acteur secondaire | Évalue les règles et envoie notifications email/webhook) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 465.5 Tm (2. User stories) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 436.0 Tm (US-01 - Uploader un fichier \(Analyste\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 419.5 Tm (**En tant qu'** analyste, **je veux** déposer un fichier CSV/JSON/TXT par glisser-déposer **afin) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 404.0 Tm (de** rendre ses logs consultables rapidement.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 383.5 Tm (Critères d'acceptation :) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 368.0 Tm (- Extension acceptée : `.csv`, `.json`, `.txt` ; taille max configurable \(100 Mo par défaut\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 352.5 Tm (- Barre de progression affichée pendant le transfert.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 337.0 Tm (- Format et contenu validés avant injection \(colonnes CSV, syntaxe JSON\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 321.5 Tm (- Les 10 premières lignes sont prévisualisées.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 306.0 Tm (- Le fichier est déposé dans le dossier surveillé par Logstash et son statut est suivi.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 277.5 Tm (US-02 - Rechercher un log \(Analyste\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 261.0 Tm (**En tant qu'** analyste, **je veux** rechercher en texte libre avec filtres **afin de**) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 245.5 Tm (diagnostiquer un incident en moins de 2 secondes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 225.0 Tm (Critères d'acceptation :) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 209.5 Tm (- Filtres : niveau, service, plage de dates.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 194.0 Tm (- Bouton de réinitialisation des filtres.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 178.5 Tm (- Résultats paginés par 50, triables, avec détail et export CSV.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 150.0 Tm (US-03 - Consulter les KPI \(Responsable métier\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 133.5 Tm (**En tant que** responsable métier, **je veux** voir les 4 indicateurs sur l'accueil **afin de**) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 118.0 Tm (suivre l'activité sans requête technique.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 97.5 Tm (Critères d'acceptation : total des logs, logs du jour, logs en erreur, nombre de fichiers,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 82.0 Tm (graphiques de synthèse.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 12) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Length 5268 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 775.5 Tm (US-04 - Configurer une alerte \(Administrateur\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 759.0 Tm (**En tant qu'** administrateur, **je veux** créer une règle de seuil sur les erreurs de paiement) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 743.5 Tm (**afin d'être prévenu en cas de pic**.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 723.0 Tm (Critères d'acceptation : seuil, regex, fenêtre, gravité, cooldown, canal email ou webhook.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 694.5 Tm (US-05 - Recevoir une alerte \(Analyste\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 678.0 Tm (**En tant qu'** analyste, **je veux** recevoir une notification et voir l'alerte dans un tableau de) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 662.5 Tm (bord **afin de** réagir immédiatement.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 634.0 Tm (US-06 - Voir les logs en direct \(Analyste\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 617.5 Tm (**En tant qu'** analyste, **je veux** une page Live Logs avec pause et filtre **afin de**) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 602.0 Tm (surveiller une montée en charge.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 573.5 Tm (US-07 - Consulter l'historique \(Analyste\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 557.0 Tm (**En tant qu'** analyste, **je veux** retrouver mes recherches et mes uploads **afin de** reprendre) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 541.5 Tm (une investigation.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 511.5 Tm (3. Règles métier) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 487.0 Tm (Réf. | Règle) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 472.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 458.0 Tm (BR-01 | Un fichier dépasse 100 Mo est refusé avec un message explicite.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 443.5 Tm (BR-02 | Un CSV doit contenir au moins les colonnes `@timestamp`, `level`, `service`, `message`.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 429.0 Tm (BR-03 | Une ligne CSV invalide est ignorée et comptabilisée dans `error_count` du fichier.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 414.5 Tm (BR-04 | Un JSON doit être un objet ou un tableau d'objets ; sinon le fichier est rejeté.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 400.0 Tm (BR-05 | Aucun numéro de carte bancaire ne doit apparaître dans les logs \(PCI-DSS\) : masquage par) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 385.5 Tm (regex à l'upload.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 371.0 Tm (BR-06 | Les IP et identifiants utilisateurs sont traités comme données personnelles \(RGPD\) :) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 356.5 Tm (durée de rétention documentée.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 342.0 Tm (BR-07 | Une règle d'alerte ne notifie plus qu'une fois par fenêtre de cooldown.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 327.5 Tm (BR-08 | Les rôles sont `admin` et `analyste` ; le responsable métier a un accès en lecture seule) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 313.0 Tm (aux tableaux de bord.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 298.5 Tm (BR-09 | Le statut d'un fichier passe `uploaded` -> `processing` -> `indexed` ou `error`.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 284.0 Tm (BR-10 | Une recherche est historisée dans MongoDB avec l'utilisateur, la date et les filtres.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 250.0 Tm (4. Cas d'utilisation) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 228.0 Tm (flowchart LR) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 218.0 Tm (    A[Administrateur technique] --> UC1[Gérer les utilisateurs]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 208.0 Tm (    A --> UC2[Configurer les alertes]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 198.0 Tm (    A --> UC3[Superviser la plateforme]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 188.0 Tm (    B[Analyste / DevOps] --> UC4[Uploader un fichier]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 178.0 Tm (    B --> UC5[Rechercher des logs]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 168.0 Tm (    B --> UC6[Diagnostiquer un incident]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 158.0 Tm (    B --> UC7[Recevoir une alerte]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 148.0 Tm (    C[Responsable métier] --> UC8[Consulter les KPI]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 138.0 Tm (    D[Système d'alerting] --> UC9[Évaluer les règles]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 128.0 Tm (    D --> UC10[Envoyer une notification]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 118.0 Tm (    UC9 --> UC2) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 108.0 Tm (    UC9 --> UC10) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 98.0 Tm (    UC10 --> UC7) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 88.0 Tm (    UC4 --> UC5) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 78.0 Tm (    UC5 --> UC6) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 13) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Length 2378 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 775.5 Tm (Scénario principal - Upload et indexation) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 754.0 Tm (1. L'analyste sélectionne un fichier CSV.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 738.5 Tm (2. La webapp valide l'extension, la taille et les colonnes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 723.0 Tm (3. La webapp affiche un aperçu des 10 premières lignes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 707.5 Tm (4. L'analyste confirme l'injection.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 692.0 Tm (5. La webapp copie le fichier dans le dossier surveillé et crée les métadonnées dans MongoDB) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 676.5 Tm (\(`processing`\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 661.0 Tm (6. Logstash détecte le fichier, applique le pipeline CSV et envoie les documents à Elasticsearch.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 645.5 Tm (7. La webapp met le statut à `indexed` avec le nombre de logs.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 630.0 Tm (8. L'analyste voit les logs dans la recherche et dans Kibana.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 601.5 Tm (Scénario alternatif - Format invalide) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 580.0 Tm (3a. La syntaxe JSON est invalide -> message d'erreur précis avec numéro de ligne, fichier non) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 564.5 Tm (déposé, statut `error`.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 536.0 Tm (Scénario d'alerte - Pic d'erreurs de paiement) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 514.5 Tm (1. Le worker interroge Elasticsearch toutes les 30 secondes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 499.0 Tm (2. La règle `payment_error_spike` détecte plus de 20 erreurs sur 5 minutes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 483.5 Tm (3. Le cooldown est respecté.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 468.0 Tm (4. Une notification email et un webhook sont envoyés.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 452.5 Tm (5. L'alerte apparaît dans le tableau de bord avec la gravité `critical`.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 14) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Length 6132 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 3 - Architecture C4 et deploiement Docker) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ces diagrammes expliquent comment les services dialoguent et comment ils sont deployes. Ils) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (servent de feuille de route pour ecrire le docker-compose du Sprint 2.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (03 - Architecture générale \(modèle C4\) et déploiement Docker) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 640.0 Tm (1. Principes) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 618.5 Tm (- Une seule plateforme, neuf conteneurs, un réseau Docker `bridge` unique.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 603.0 Tm (- Séparation des responsabilités : webapp, ingestion, stockage, recherche, visualisation,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 587.5 Tm (alerting.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 572.0 Tm (- Toute la configuration passe par des variables d'environnement \(`.env`\), jamais par des secrets) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 556.5 Tm (versionnés.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 541.0 Tm (- Persistance des données par volumes Docker nommés.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 525.5 Tm (- Healthchecks et redémarrage automatique sur tous les services critiques.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 495.5 Tm (2. Niveau 1 - Contexte système) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 473.5 Tm (C4Context) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 463.5 Tm (    title Contexte - plateforme ELK E-Commerce Monitoring) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 453.5 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 443.5 Tm (    Person\(admin, "Administrateur technique", "Gère utilisateurs, alertes et configuration"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 433.5 Tm (    Person\(analyste, "Analyste / DevOps", "Upload, recherche, diagnostic"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 423.5 Tm (    Person\(metier, "Responsable métier", "Consulte KPI et tableaux de bord"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 413.5 Tm (    Person\(encadrant, "Encadrant", "Valide l'architecture et les livrables"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 403.5 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 393.5 Tm (    System\(elk, "ELK E-Commerce Monitoring", "Centralise, indexe, recherche et visualise les logs e-co) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 383.5 Tm (mmerce"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 373.5 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 363.5 Tm (    System_Ext\(faker, "Script Faker", "Génère des logs CSV/JSON simulés"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 353.5 Tm (    System_Ext\(mail, "Serveur SMTP", "Notifications email"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 343.5 Tm (    System_Ext\(webhook, "Webhook externe", "Notifications Slack/Teams"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 333.5 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 323.5 Tm (    Rel\(analyste, elk, "Upload, recherche, diagnostic"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 313.5 Tm (    Rel\(admin, elk, "Configuration et alertes"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 303.5 Tm (    Rel\(metier, elk, "Consulte les KPI"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 293.5 Tm (    Rel\(encadrant, elk, "Valide les jalons"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 283.5 Tm (    Rel\(faker, elk, "Fournit les logs de test"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 273.5 Tm (    Rel\(elk, mail, "Envoie alertes"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 263.5 Tm (    Rel\(elk, webhook, "Envoie alertes"\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 231.5 Tm (3. Niveau 2 - Conteneurs) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 209.5 Tm (C4Container) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 199.5 Tm (    title Conteneurs - vue d'ensemble) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 189.5 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 179.5 Tm (    Person\(user, "Utilisateur", "Analyste, admin ou métier"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 169.5 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 159.5 Tm (    Container_Boundary\(platform, "Plateforme ELK \(réseau Docker bridge\)"\) {) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 149.5 Tm (        Container\(webapp, "webapp \(Flask\)", "Python 3.11-slim :8000", "Interface web, API REST, valida) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 139.5 Tm (tion et upload"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 129.5 Tm (        Container\(logstash, "logstash", "Logstash 8.x :5044/9600", "Parsing CSV/JSON, enrichissement, ) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 119.5 Tm (envoi ES"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 109.5 Tm (        Container\(es, "elasticsearch", "Elasticsearch 8.x :9200", "Indexation et recherche des logs"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 99.5 Tm (        Container\(kibana, "kibana", "Kibana 8.x :5601", "Visualisations et dashboards"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 89.5 Tm (        Container\(mongo, "mongodb", "MongoDB 7.x :27017", "Métadonnées, historique, règles d'alerte"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 79.5 Tm (        Container\(redis, "redis", "Redis 7.x :6379", "Cache, sessions, file d'attente, rate limiting"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 69.5 Tm (        Container\(worker, "worker d'alerting", "Python 3.11", "Évalue les règles et notifie"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 59.5 Tm (        Container\(nginx, "nginx \(optionnel\)", "Nginx :80", "Reverse proxy"\)) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 15) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Length 6870 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 781.0 Tm (    }) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 771.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 761.0 Tm (    ContainerDb\(esdata, "Volume elasticsearch-data", "Données indexées"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 751.0 Tm (    ContainerDb\(mongodata, "Volume mongodb-data", "Métadonnées"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 741.0 Tm (    ContainerDb\(watched, "Volume watched", "Fichiers déposés"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 731.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 721.0 Tm (    Rel\(user, nginx, "HTTPS/HTTP"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 711.0 Tm (    Rel\(nginx, webapp, "Proxy :8000"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 701.0 Tm (    Rel\(webapp, watched, "Dépose le fichier"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 691.0 Tm (    Rel\(logstash, watched, "Surveille le dossier"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 681.0 Tm (    Rel\(logstash, es, "Envoie les documents"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 671.0 Tm (    Rel\(webapp, es, "Recherche et stats"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 661.0 Tm (    Rel\(webapp, mongo, "Métadonnées et historique"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 651.0 Tm (    Rel\(webapp, redis, "Cache et sessions"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 641.0 Tm (    Rel\(es, esdata, "Persistance"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 631.0 Tm (    Rel\(mongo, mongodata, "Persistance"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 621.0 Tm (    Rel\(worker, es, "Requêtes d'évaluation"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 611.0 Tm (    Rel\(worker, mongo, "Lit les règles"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 601.0 Tm (    Rel\(worker, redis, "File d'attente et cooldown"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 591.0 Tm (    Rel\(kibana, es, "Visualisation"\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 559.0 Tm (4. Niveau 3 - Composants de la webapp) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 537.0 Tm (C4Component) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 527.0 Tm (    title Composants - webapp Flask) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 517.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 507.0 Tm (    Container\(webapp, "webapp Flask", "Python 3.11", "Application web et API"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 497.0 Tm (    Container\(es, "Elasticsearch", "Recherche"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 487.0 Tm (    Container\(mongo, "MongoDB", "Métadonnées"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 477.0 Tm (    Container\(redis, "Redis", "Cache/sessions"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 467.0 Tm (    Container\(logstash, "Logstash", "Ingestion"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 457.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 447.0 Tm (    Component\(routes, "Routes web", "Jinja2 + Bootstrap", "Accueil, upload, recherche, historique, ale) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 437.0 Tm (rtes"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 427.0 Tm (    Component\(api, "API REST /api/v1", "Flask-RESTful", "logs, logs/:id, files, stats"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 417.0 Tm (    Component\(upload, "Service d'upload", "Python", "Validation, aperçu, copie dans watched"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 407.0 Tm (    Component\(search, "Service de recherche", "Python", "Requêtes ES, filtres, historisation"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 397.0 Tm (    Component\(auth, "Authentification", "Flask-Login", "Rôles admin/analyste, sessions Redis"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 387.0 Tm (    Component\(alertui, "Interface alertes", "JavaScript", "Règles et tableau de bord"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 377.0 Tm (    Component\(ws, "WebSocket", "Flask-SocketIO", "Compteurs et Live Logs"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 367.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 357.0 Tm (    Rel\(routes, upload, "Utilise"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 347.0 Tm (    Rel\(routes, search, "Utilise"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 337.0 Tm (    Rel\(routes, alertui, "Utilise"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 327.0 Tm (    Rel\(api, search, "Utilise"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 317.0 Tm (    Rel\(upload, mongo, "Écrit métadonnées"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 307.0 Tm (    Rel\(upload, logstash, "Dépose fichier"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 297.0 Tm (    Rel\(search, es, "Interroge"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 287.0 Tm (    Rel\(search, mongo, "Historise"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 277.0 Tm (    Rel\(auth, redis, "Sessions"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 267.0 Tm (    Rel\(search, redis, "Cache"\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 257.0 Tm (    Rel\(ws, es, "Flux temps réel"\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 225.0 Tm (5. Déploiement Docker) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 203.0 Tm (flowchart TB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 193.0 Tm (    subgraph Host["Machine hôte \(min. 4 Go RAM pour Docker\)"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 183.0 Tm (        subgraph Net["Réseau bridge : elk-network"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 173.0 Tm (            NGINX["nginx:80 \(optionnel\)"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 163.0 Tm (            WEB["webapp:8000<br/>python:3.11-slim"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 153.0 Tm (            LS["logstash:5044 / 9600"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 143.0 Tm (            ES["elasticsearch:9200"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 133.0 Tm (            KB["kibana:5601"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 123.0 Tm (            MG["mongodb:27017"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 113.0 Tm (            RD["redis:6379"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 103.0 Tm (            WK["worker d'alerting"]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 93.0 Tm (        end) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 83.0 Tm (        V1[\("volume elasticsearch-data"\)]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 73.0 Tm (        V2[\("volume mongodb-data"\)]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 63.0 Tm (        V3[\("volume redis-data"\)]) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 16) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Length 4281 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 781.0 Tm (        V4[\("volume watched"\)]) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 771.0 Tm (    end) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 761.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 751.0 Tm (    USER[Utilisateur] --> NGINX --> WEB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 741.0 Tm (    NGINX --> KB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 731.0 Tm (    WEB --> V4) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 721.0 Tm (    LS --> V4) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 711.0 Tm (    LS --> ES) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 701.0 Tm (    WEB --> ES) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 691.0 Tm (    WEB --> MG) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 681.0 Tm (    WEB --> RD) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 671.0 Tm (    KB --> ES) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 661.0 Tm (    WK --> ES) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 651.0 Tm (    WK --> MG) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 641.0 Tm (    WK --> RD) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 631.0 Tm (    ES --> V1) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 621.0 Tm (    MG --> V2) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 611.0 Tm (    RD --> V3) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 580.5 Tm (5.1 Ports exposés) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 556.0 Tm (Service | Port interne | Port hôte) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 541.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 527.0 Tm (webapp | 8000 | 8000) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 512.5 Tm (elasticsearch | 9200 | 9200) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 498.0 Tm (kibana | 5601 | 5601) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 483.5 Tm (logstash | 5044 / 9600 | 5044 / 9600) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 469.0 Tm (mongodb | 27017 | 27017 \(développement\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 454.5 Tm (redis | 6379 | 6379 \(développement\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 440.0 Tm (nginx | 80 | 80 \(optionnel\)) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 407.5 Tm (5.2 Volumes et persistance) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 383.0 Tm (Volume | Contenu) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 368.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 354.0 Tm (`elasticsearch-data` | Index `logs-*` et templates) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 339.5 Tm (`mongodb-data` | Collections `files`, `searches`, `alert_rules`, `alerts`, `users`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 325.0 Tm (`redis-data` | Sessions et cache \(persistance RDB\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 310.5 Tm (`watched` | Fichiers uploadés en attente d'ingestion) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 278.0 Tm (5.3 Healthchecks) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 253.5 Tm (Service | Commande) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 239.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 224.5 Tm (webapp | `curl -f http://localhost:8000/health`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 210.0 Tm (elasticsearch | `curl -f http://localhost:9200/_cluster/health`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 195.5 Tm (mongodb | `mongosh --eval db.adminCommand\('ping'\)`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 181.0 Tm (redis | `redis-cli ping`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 166.5 Tm (logstash | `curl -f http://localhost:9600/_node/stats`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 142.0 Tm (Politique : `restart: unless-stopped`, `depends_on` avec conditions `service_healthy` pour les) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 126.5 Tm (dépendances critiques.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 96.5 Tm (6. Décisions d'architecture) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 72.0 Tm (Décision | Justification) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 17) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Length 1820 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 778.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 764.0 Tm (Index `logs-*` avec template | Mapping unique pour tous les types de logs, évolutif par alias) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 749.5 Tm (Deux pipelines Logstash séparés \(CSV / JSON\) | Parsing spécifique et gestion d'erreurs distincte) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 735.0 Tm (Worker d'alerting dédié | Découplage de la webapp, évaluation périodique indépendante) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 720.5 Tm (Redis pour cache + sessions + cooldown | Faible latence, structures adaptées \(TTL, listes, sets\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 706.0 Tm (MongoDB pour métadonnées | Schéma flexible pour historique et règles d'alerte) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 691.5 Tm (Kibana intégré par iframe dans l'app | Réutilisation des dashboards sans duplication de graphs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 677.0 Tm (Nginx optionnel | Reverse proxy et terminaison TLS si déploiement exposé) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 643.0 Tm (7. Validation attendue) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 621.5 Tm (- [x] Périmètre et services identifiés) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 606.0 Tm (- [x] Flux upload -> Logstash -> Elasticsearch décrit) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 590.5 Tm (- [x] Volumes et healthchecks définis) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 575.0 Tm (- [ ] Signature de validation de l'encadrant \(voir `validation-architecture.md`\)) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 18) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Length 5479 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 4 - Sequences et modeles de donnees) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ces schemas montrent le deroulement des operations et la structure des donnees. Ils servent de) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (reference pour le backend du Sprint 3 et les modules avances du Sprint 5.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (04 - Diagrammes de séquence et modèles de données) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 640.0 Tm (1. Séquence - Upload et indexation d'un fichier CSV) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 618.0 Tm (sequenceDiagram) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 608.0 Tm (    actor A as Analyste) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 598.0 Tm (    participant W as webapp Flask) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 588.0 Tm (    participant M as MongoDB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 578.0 Tm (    participant F as Volume watched) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 568.0 Tm (    participant L as Logstash) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 558.0 Tm (    participant E as Elasticsearch) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 548.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 538.0 Tm (    A->>W: POST /api/v1/upload \(fichier.csv\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 528.0 Tm (    W->>W: Vérifie extension, taille <= 100 Mo) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 518.0 Tm (    W->>W: Valide colonnes et masque les PAN) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 508.0 Tm (    W-->>A: Aperçu des 10 premières lignes) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 498.0 Tm (    A->>W: Confirme l'injection) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 488.0 Tm (    W->>F: Copie le fichier) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 478.0 Tm (    W->>M: Insert files {status: processing}) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 468.0 Tm (    W-->>A: 202 Accepted + file_id) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 458.0 Tm (    L->>F: Détecte le nouveau fichier) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 448.0 Tm (    L->>L: Parse CSV, filtre, enrichit) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 438.0 Tm (    L->>E: Bulk index logs-*) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 428.0 Tm (    E-->>L: Résultat \(indexed / errors\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 418.0 Tm (    L->>E: Refresh de l'index) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 408.0 Tm (    W->>E: Vérifie le nombre de documents \(file_id\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 398.0 Tm (    W->>M: Update files {status: indexed, log_count}) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 388.0 Tm (    W-->>A: Statut "indexé" visible dans l'historique) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 356.0 Tm (2. Séquence - Recherche avec filtres et historisation) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 334.0 Tm (sequenceDiagram) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 324.0 Tm (    actor A as Analyste) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 314.0 Tm (    participant W as webapp Flask) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 304.0 Tm (    participant R as Redis) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 294.0 Tm (    participant E as Elasticsearch) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 284.0 Tm (    participant M as MongoDB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 274.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 264.0 Tm (    A->>W: GET /search?q=timeout&level=ERROR&from=...&to=...) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 254.0 Tm (    W->>W: Construit la requête ES) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 244.0 Tm (    W->>R: GET cache:search:<hash>) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 234.0 Tm (    alt Cache hit) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 224.0 Tm (        R-->>W: Résultats) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 214.0 Tm (    else Cache miss) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 204.0 Tm (        W->>E: Search logs-* \(query + filters\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 194.0 Tm (        E-->>W: Hits + agrégations) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 184.0 Tm (        W->>R: SETEX cache:search:<hash> 300s) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 174.0 Tm (    end) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 164.0 Tm (    W->>M: Insert searches {user, filters, nb_results, date}) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 154.0 Tm (    W-->>A: Tableau paginé \(50\) + graphiques) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 144.0 Tm (    A->>W: Clic sur un log) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 134.0 Tm (    W->>E: GET document by id) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 124.0 Tm (    E-->>W: Log complet) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 114.0 Tm (    W-->>A: Panneau de détail) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 82.0 Tm (3. Séquence - Évaluation d'une règle d'alerte) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 60.0 Tm (sequenceDiagram) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 19) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Length 5946 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 781.0 Tm (    participant K as Worker d'alerting) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 771.0 Tm (    participant M as MongoDB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 761.0 Tm (    participant E as Elasticsearch) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 751.0 Tm (    participant R as Redis) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 741.0 Tm (    participant S as SMTP) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 731.0 Tm (    participant H as Webhook) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 721.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 711.0 Tm (    loop Toutes les 30 s) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 701.0 Tm (        K->>M: Lit alert_rules actives) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 691.0 Tm (        M-->>K: Règles \(seuil, regex, fenêtre, gravité\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 681.0 Tm (        K->>E: Count erreurs paiement sur la fenêtre) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 671.0 Tm (        E-->>K: Nombre + échantillon) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 661.0 Tm (        alt Seuil dépassé ET cooldown écoulé) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 651.0 Tm (            K->>R: SET alert:cooldown:<rule> TTL) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 641.0 Tm (            K->>M: Insert alerts {rule, severity, count}) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 631.0 Tm (            K->>S: Email d'alerte) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 621.0 Tm (            K->>H: POST webhook JSON) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 611.0 Tm (            S-->>K: 200 OK \(ou relance\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 601.0 Tm (            H-->>K: 200 OK \(ou relance\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 591.0 Tm (        else Cooldown actif) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 581.0 Tm (            K->>K: Ignore la notification) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 571.0 Tm (        end) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 561.0 Tm (    end) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 529.0 Tm (4. Séquence - Live Logs \(WebSocket, module H\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 507.0 Tm (sequenceDiagram) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 497.0 Tm (    actor A as Analyste) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 487.0 Tm (    participant W as webapp Flask) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 477.0 Tm (    participant S as SocketIO) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 467.0 Tm (    participant E as Elasticsearch) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 457.0 Tm () Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 447.0 Tm (    A->>W: Ouvre /live) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 437.0 Tm (    W->>S: Connexion WebSocket) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 427.0 Tm (    loop Toutes les 2 s) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 417.0 Tm (        S->>E: Search les logs des 2 dernières secondes) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 407.0 Tm (        E-->>S: Nouveaux logs) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 397.0 Tm (        S-->>A: push counters + lignes de log) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 387.0 Tm (    end) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 377.0 Tm (    A->>S: Pause / filtre niveau) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 367.0 Tm (    S-->>A: Flux suspendu ou filtré) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 344.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 314.5 Tm (5. Modèle de données - Elasticsearch) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 285.0 Tm (5.1 Index template `logs-*`) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 263.0 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 253.0 Tm (  "index_patterns": ["logs-*"],) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 243.0 Tm (  "priority": 100,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 233.0 Tm (  "settings": {) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 223.0 Tm (    "number_of_shards": 1,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 213.0 Tm (    "number_of_replicas": 0,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 203.0 Tm (    "refresh_interval": "1s",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 193.0 Tm (    "index.mapping.total_fields.limit": 2000) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 183.0 Tm (  },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 173.0 Tm (  "mappings": {) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 163.0 Tm (    "properties": {) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 153.0 Tm (      "@timestamp":     { "type": "date", "format": "strict_date_optional_time||epoch_millis" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 143.0 Tm (      "log_type":       { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 133.0 Tm (      "level":          { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 123.0 Tm (      "service":        { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 113.0 Tm (      "message":        { "type": "text", "fields": { "keyword": { "type": "keyword", "ignore_above": ) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 103.0 Tm (256 } } },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 93.0 Tm (      "order_id":       { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 83.0 Tm (      "user_id":        { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 73.0 Tm (      "product_id":     { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 63.0 Tm (      "payment_method": { "type": "keyword" },) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 20) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Length 4891 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 781.0 Tm (      "amount":         { "type": "scaled_float", "scaling_factor": 100 },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 771.0 Tm (      "status_code":    { "type": "integer" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 761.0 Tm (      "response_time_ms": { "type": "integer" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 751.0 Tm (      "event":          { "type": "keyword" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 741.0 Tm (      "fraud_score":    { "type": "float" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 731.0 Tm (      "client_ip":      { "type": "ip" },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 721.0 Tm (      "file_id":        { "type": "keyword" }) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 711.0 Tm (    }) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 701.0 Tm (  }) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 691.0 Tm (}) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 660.5 Tm (5.2 Exemple de document) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 638.5 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 628.5 Tm (  "@timestamp": "2026-10-27T14:32:10Z",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 618.5 Tm (  "log_type": "transaction",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 608.5 Tm (  "level": "ERROR",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 598.5 Tm (  "service": "payment-api",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 588.5 Tm (  "message": "Payment declined for order 48213",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 578.5 Tm (  "order_id": "ORD-48213",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 568.5 Tm (  "user_id": "USR-1029",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 558.5 Tm (  "payment_method": "card",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 548.5 Tm (  "amount": 149.99,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 538.5 Tm (  "status_code": 500,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 528.5 Tm (  "response_time_ms": 812,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 518.5 Tm (  "event": "payment_failed",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 508.5 Tm (  "fraud_score": 0.12,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 498.5 Tm (  "client_ip": "192.168.10.42",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 488.5 Tm (  "file_id": "ELK-15") Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 478.5 Tm (}) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 456.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 426.0 Tm (6. Modèle de données - MongoDB) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 404.5 Tm (Base : `elk_monitoring`.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 376.0 Tm (6.1 Collection `files`) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 354.0 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 344.0 Tm (  "_id": "ObjectId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 334.0 Tm (  "name": "transactions_2026-10-27.csv",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 324.0 Tm (  "upload_date": "ISODate",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 314.0 Tm (  "size_bytes": 204800,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 304.0 Tm (  "format": "csv",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 294.0 Tm (  "status": "indexed",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 284.0 Tm (  "log_count": 1500,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 274.0 Tm (  "error_count": 3,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 264.0 Tm (  "uploaded_by": "accountId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 254.0 Tm (  "watched_path": "/app/watched/transactions_2026-10-27.csv") Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 244.0 Tm (}) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 221.5 Tm (Index : `{ name: 1, upload_date: -1 }`, `{ status: 1 }`.) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 193.0 Tm (6.2 Collection `searches`) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 171.0 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 161.0 Tm (  "_id": "ObjectId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 151.0 Tm (  "user": "accountId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 141.0 Tm (  "query": "timeout",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 131.0 Tm (  "filters": { "level": "ERROR", "service": "payment-api", "from": "...", "to": "..." },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 121.0 Tm (  "nb_results": 42,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 111.0 Tm (  "created_at": "ISODate") Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 101.0 Tm (}) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 78.5 Tm (Index : `{ user: 1, created_at: -1 }`.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 21) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Length 4567 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 775.5 Tm (6.3 Collection `alert_rules`) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 753.5 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 743.5 Tm (  "_id": "ObjectId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 733.5 Tm (  "name": "payment_error_spike",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 723.5 Tm (  "enabled": true,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 713.5 Tm (  "condition": { "field": "message", "regex": "payment.*declined", "threshold": 20, "window_seconds": ) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 703.5 Tm (300 },) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 693.5 Tm (  "severity": "critical",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 683.5 Tm (  "cooldown_seconds": 900,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 673.5 Tm (  "channels": ["email", "webhook"],) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 663.5 Tm (  "created_by": "accountId") Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 653.5 Tm (}) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 623.0 Tm (6.4 Collection `alerts`) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 601.0 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 591.0 Tm (  "_id": "ObjectId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 581.0 Tm (  "rule_id": "ObjectId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 571.0 Tm (  "triggered_at": "ISODate",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 561.0 Tm (  "count": 27,) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 551.0 Tm (  "severity": "critical",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 541.0 Tm (  "sample_logs": ["ORD-48213", "ORD-48216"],) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 531.0 Tm (  "notified": true) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 521.0 Tm (}) Tj ET
+BT /F2 10.5 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 490.5 Tm (6.5 Collection `users`) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 468.5 Tm ({) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 458.5 Tm (  "_id": "accountId",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 448.5 Tm (  "display_name": "Dhahri Rayen",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 438.5 Tm (  "role": "admin",) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 428.5 Tm (  "created_at": "ISODate") Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 418.5 Tm (}) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 396.0 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 366.0 Tm (7. Modèle de données - Redis) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 341.5 Tm (Clé | Type | TTL | Usage) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 327.0 Tm (--- | --- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 312.5 Tm (`session:<sid>` | Hash | 24 h | Sessions Flask-Login) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 298.0 Tm (`cache:search:<sha256>` | String \(JSON\) | 300 s | Résultats de recherche) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 283.5 Tm (`cache:stats` | String \(JSON\) | 60 s | KPI de l'accueil) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 269.0 Tm (`ratelimit:<user>:<minute>` | String \(compteur\) | 60 s | Limitation de débit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 254.5 Tm (`alert:cooldown:<rule_id>` | String | `cooldown_seconds` | Anti-spam d'alertes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 240.0 Tm (`alert:queue` | Liste | - | File d'attente des notifications) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 215.5 Tm (---) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 185.5 Tm (8. Correspondance avec les exigences) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 161.0 Tm (Exigence | Livrable ci-dessus) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 146.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 132.0 Tm (F06, F13 | Collections `files`, `searches`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 117.5 Tm (F07 | Index template `logs-*`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 103.0 Tm (F11, F12 | Séquence de recherche et cache Redis) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 88.5 Tm (F14 | API REST décrite dans l'architecture C4) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 74.0 Tm (F17 | Clés Redis `cache:*` et `ratelimit:*`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 59.5 Tm (F19 | Séquence d'alerting et collections `alert_rules`, `alerts`) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 22) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Length 255 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 778.5 Tm (F20 | Séquence WebSocket) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 23) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Length 4201 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 5 - Wireframes des 5 pages) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ces maquettes decrivent l'interface attendue. Elles servent de reference pour le frontend du) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (Sprint 4.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (05 - Wireframes des 5 pages) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 649.5 Tm (Les maquettes sont livrées en HTML autonome dans `wireframes/`. Elles peuvent être ouvertes dans un) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 634.0 Tm (navigateur puis importées comme écrans dans Figma pour la mise en forme définitive.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 610.5 Tm (# | Page | Fichier | Contenu) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 596.0 Tm (--- | --- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 581.5 Tm (1 | Accueil | `wireframes/01-accueil.html` | 4 KPI \(total, jour, erreurs, fichiers\), 2) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 567.0 Tm (graphiques, derniers logs, iframe Kibana) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 552.5 Tm (2 | Upload | `wireframes/02-upload.html` | Drag & drop, barre de progression, aperçu 10 lignes,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 538.0 Tm (fichiers récents) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 523.5 Tm (3 | Recherche | `wireframes/03-recherche.html` | Filtres \(texte, niveau, service, dates\),) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 509.0 Tm (tableau paginé, détail d'un log, export CSV) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 494.5 Tm (4 | Historique | `wireframes/04-historique.html` | Onglets recherches / uploads, relance d'une) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 480.0 Tm (recherche) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 465.5 Tm (5 | Alertes | `wireframes/05-alertes.html` | Règles, canaux email/webhook, cooldown, alertes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 451.0 Tm (déclenchées) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 426.5 Tm (Ouvrir `wireframes/index.html` pour accéder aux cinq écrans.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 396.5 Tm (Convention de design) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 375.0 Tm (- Palette : fond `#f5f6f8`, en-tête `#1f2d3d`, accent `#1f6feb`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 359.5 Tm (- Bootstrap 5 en implémentation finale ; les maquettes utilisent un CSS minimal équivalent.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 344.0 Tm (- Navigation identique sur les 5 pages : Accueil, Upload, Recherche, Historique, Alertes,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 328.5 Tm (Déconnexion.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 313.0 Tm (- Responsive prévu : grille 4 colonnes sur desktop, 2 sur tablette, 1 sur mobile.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 297.5 Tm (- Retour visuel obligatoire pendant upload et recherche \(barre de progression, état de) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 282.0 Tm (chargement\).) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 252.0 Tm (Correspondance avec les exigences) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 227.5 Tm (Exigence | Maquette) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 213.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 198.5 Tm (F01, F02, F03, F04 | `02-upload.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 184.0 Tm (F05, F13 | `04-historique.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 169.5 Tm (F10 | `01-accueil.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 155.0 Tm (F11, F12 | `03-recherche.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 140.5 Tm (F15 | Toutes \(navigation et grille responsive\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 126.0 Tm (F19 | `05-alertes.html`) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 24) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Length 4490 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 6 - Dossier de validation du jalon S1) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce dernier chapitre resume les pieces remises et la grille de validation a faire signer par) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (l'encadrant.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (Validation de l'architecture - Jalon S1) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 640.0 Tm (Objet) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 618.5 Tm (Dossier de validation de l'architecture remis à l'encadrant à la fin de la semaine 1, conformément) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 603.0 Tm (au planning du cahier des charges.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 573.0 Tm (Pièces du dossier) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 548.5 Tm (Livrable | Fichier | État) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 534.0 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 519.5 Tm (Analyse fonctionnelle et non fonctionnelle \(5-8 p.\) | `01-analyse-fonctionnelle.md` | Produit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 505.0 Tm (Acteurs, user stories, règles métier, cas d'utilisation |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 490.5 Tm (`02-acteurs-user-stories-regles-cas.md` | Produit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 476.0 Tm (Architecture C4 et déploiement Docker | `03-architecture-c4.md` | Produit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 461.5 Tm (Diagrammes de séquence et modèles de données | `04-sequences-et-modeles-donnees.md` | Produit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 447.0 Tm (5 wireframes | `05-wireframes.md` + `wireframes/` | Produit) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 432.5 Tm (Scénario retenu et dépôt local | `00-scenario-A-et-repo.md` | Produit) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 398.5 Tm (Grille de validation) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 374.0 Tm (Critère | Attendu | Constat) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 359.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 345.0 Tm (Scénario justifié | Scénario A avec KPI et cas d'alerte | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 330.5 Tm (Périmètre clair | Types de logs et hors périmètre | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 316.0 Tm (Acteurs identifiés | Admin, analyste, métier, système d'alerting | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 301.5 Tm (Chaîne complète | Upload -> Logstash -> Elasticsearch -> recherche -> Kibana | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 287.0 Tm (Services et réseau | 9 conteneurs, réseau bridge, ports documentés | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 272.5 Tm (Persistance | Volumes ES, MongoDB, Redis, watched | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 258.0 Tm (Résilience | Healthchecks et `restart: unless-stopped` | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 243.5 Tm (Sécurité | `.env.example` sans secret, masquage PCI, RGPD | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 229.0 Tm (Modèles de données | Mapping ES, collections MongoDB, clés Redis | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 214.5 Tm (Maquettes | 5 pages couvrant les parcours principaux | OK) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 200.0 Tm (Faisabilité S2 | Stack compatible avec Docker Compose et `python:3.11-slim` | OK) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 166.0 Tm (Décisions à confirmer par l'encadrant) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 144.5 Tm (1. **Index unique `logs-*`** avec template plutôt qu'un index par type de log.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 129.0 Tm (2. **Deux pipelines Logstash** \(CSV et JSON\) plutôt qu'un pipeline unique avec conditionnels.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 113.5 Tm (3. **Worker d'alerting séparé** de la webapp.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 98.0 Tm (4. **Kibana intégré par iframe** dans l'application web.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 68.0 Tm (Conclusion) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 25) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Length 1347 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 777.5 Tm (Le dossier est complet et prêt pour relecture. La signature de l'encadrant reste une étape externe) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 762.0 Tm (: elle ne peut pas être produite dans le dépôt.) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 741.0 Tm (Nom de l'encadrant : ..............................................) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 731.0 Tm (Date : ...........................................................) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 721.0 Tm (Décision : [ ] Validé   [ ] Validé avec réserves   [ ] À reprendre) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 711.0 Tm (Réserves éventuelles : ............................................) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 701.0 Tm (Signature : .......................................................) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 669.0 Tm (Statut du jalon) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 647.5 Tm (- [x] Livrables S1 produits) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 632.0 Tm (- [ ] Validation signée par l'encadrant \(action externe\)) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 26) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Length 780 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (PARTIE 2 - SPRINT 2 \(TERMINE\)) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Setup et infrastructure) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (Tickets ELK-10 a ELK-15 : 6 stories passees en Done, 21 story points. Chapitre 7 :) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (docker-compose 6 services, webapp Flask, pipelines Logstash, generateur Faker,) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (template Elasticsearch et index pattern Kibana.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 27) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Length 5619 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 7 - Sprint 2 : Setup et infrastructure) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre explique comment l'architecture du Sprint 1 devient un environnement concret : un) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (seul docker compose up lance Elasticsearch, Kibana, Logstash, MongoDB, Redis et la webapp) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 697.0 Tm (Flask. Il decrit aussi le generateur Faker et les donnees deja produites.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 690.0 m 543 690.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 655.0 Tm (Sprint 2 - Setup et infrastructure) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (Ce que j'ai fait, et pourquoi) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 602.5 Tm (Ce sprint transforme l'architecture théorique du Sprint 1 en un environnement réellement) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 587.0 Tm (démarrable. L'idée est simple : **un seul fichier `docker compose up` doit lancer toute la) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 571.5 Tm (plateforme**. Chaque fichier créé ci-dessous répond à un ticket Jira précis.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 548.0 Tm (Ticket | Fichier\(s\) | Explication simple) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 533.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 519.0 Tm (ELK-10 | `requirements.txt`, `Dockerfile`, `.env.example`, arborescence `scripts/`, `logstash/`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 504.5 Tm (`elasticsearch/`, `kibana/`, `docs/`, `wireframes/` | J'ai organisé le dépôt comme un vrai) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 490.0 Tm (projet Python et j'ai séparé les dépendances, la configuration et les livrables. `.env.example`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 475.5 Tm (est un modèle : il montre les variables nécessaires sans jamais contenir de secret réel.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 461.0 Tm (ELK-11 | `docker-compose.yml` \(services `elasticsearch` et `kibana`\) | J'ai déclaré) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 446.5 Tm (Elasticsearch en n?ud unique avec 512 Mo de heap et Kibana branché dessus. Les deux services ont) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 432.0 Tm (un healthcheck : Compose attend qu'Elasticsearch soit vraiment prêt avant de lancer Kibana.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 417.5 Tm (ELK-12 | `docker-compose.yml` \(services `logstash`, `mongodb`, `redis`, réseau `elk-network`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 403.0 Tm (volumes\) + `logstash/pipeline/logstash.conf` + `logstash/config/logstash.yml` | Logstash lit les) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 388.5 Tm (fichiers déposés dans le volume `watched`, MongoDB stocke les métadonnées et Redis sert de) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 374.0 Tm (cache. Les cinq volumes nommés évitent de perdre les données quand on redémarre les conteneurs.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 359.5 Tm (ELK-13 | `app.py`, `Dockerfile` | La webapp Flask écoute sur le port 8000, répond " Hello World) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 345.0 Tm (" sur `/`, expose `/health` pour Docker et un `/api/v1/stats` provisoire qui sera branché à) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 330.5 Tm (Elasticsearch au Sprint 3.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 316.0 Tm (ELK-14 | `scripts/generate_logs.py` | Ce script fabrique 200 logs e-commerce réalistes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 301.5 Tm (\(transactions, erreurs, navigation, performance, fraude\) et les écrit en CSV **et** en JSON. Il) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 287.0 Tm (utilise Faker dans le conteneur et possède un repli aléatoire pour tourner même sans dépendance) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 272.5 Tm (installée.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 258.0 Tm (ELK-15 | `elasticsearch/index-template.json`, `kibana/index-pattern.ndjson`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 243.5 Tm (`data/logs_transactions.csv`, `data/logs_events.json` | Le template `logs-*` définit le mapping) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 229.0 Tm (des champs \(date, keyword, text, ip\). L'index pattern Kibana pointe sur `logs-*` avec) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 214.5 Tm (`@timestamp` comme champ temporel. Les données générées sont prêtes à être injectées.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 180.5 Tm (Commandes pour vérifier chez toi) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 158.5 Tm (cd C:\\Users\\cha\\ChaProjects\\ELK-Mini-Projet) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 148.5 Tm (copy .env.example .env) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 138.5 Tm (python scripts/generate_logs.py -n 200) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 128.5 Tm (docker compose config) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 118.5 Tm (docker compose up --build) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 96.0 Tm (Ensuite :) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 75.5 Tm (- Webapp : http://localhost:8000) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 60.0 Tm (- Santé de l'app : http://localhost:8000/health) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 28) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Length 3290 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 777.5 Tm (- Elasticsearch : http://localhost:9200) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 762.0 Tm (- Kibana : http://localhost:5601) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 732.0 Tm (Contrôles déjà effectués ici) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 710.5 Tm (- `docker compose config` : **OK** - la syntaxe du fichier Compose est valide et toutes les) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 695.0 Tm (variables sont résolues.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 679.5 Tm (- `python -m py_compile app.py scripts/generate_logs.py` : **OK**.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 664.0 Tm (- Validation JSON du template Elasticsearch et des 200 logs générés : **OK**.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 648.5 Tm (- Génération réelle : `data/logs_transactions.csv` \(36 913 octets\) et `data/logs_events.json` \(99) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 633.0 Tm (957 octets\).) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 603.0 Tm (Ce qui n'a pas pu être fait ici) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 581.5 Tm (Je n'ai pas lancé `docker compose up` : même si Docker est installé, le démon n'est pas démarré) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 566.0 Tm (dans cet environnement. La validation s'arrête donc à la syntaxe et aux fichiers générés. Le jalon) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 550.5 Tm (" données visibles dans Kibana " se vérifiera chez toi après le lancement.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 520.5 Tm (Lien avec les exigences du cahier des charges) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 496.0 Tm (Exigence | Prise en charge) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 481.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 467.0 Tm (F07 - index template `logs-*` | `elasticsearch/index-template.json`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 452.5 Tm (F08 - pipelines Logstash \(base\) | `logstash/pipeline/logstash.conf` \(S3 ajoutera CSV/JSON) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 438.0 Tm (détaillés\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 423.5 Tm (F15 - base responsive | Structure Flask/Jinja2 préparée, pages au Sprint 4) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 409.0 Tm (Contraintes techniques | `python:3.11-slim`, port 8000, `.env.example`, Docker Compose 2.x) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 394.5 Tm (Jalon S2 | README + script de données + données prêtes à injector) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 360.5 Tm (Ce que cela prépare) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 339.0 Tm (Le Sprint 3 viendra brancher `app.py` sur Elasticsearch/MongoDB/Redis, remplacer le pipeline) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 323.5 Tm (Logstash basique par deux pipelines CSV et JSON complets, et ajouter les routes `/upload` et) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 308.0 Tm (`/search`. Rien dans ce sprint n'est jeté : les volumes et le réseau restent identiques.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 29) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Length 786 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (PARTIE 3 - SPRINT 3 \(TERMINE\)) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Backend) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (Tickets ELK-17 a ELK-22 : 6 stories passees en Done, 30 story points. Chapitre 8 :) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (clients Elasticsearch/MongoDB/Redis, route /upload avec masquage des cartes, route) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (/search avec cache, API REST complete et deux pipelines Logstash.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 30) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Length 5444 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 8 - Sprint 3 : Backend) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre montre comment les donnees entrent et sortent de la plateforme : upload valide) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (avec masquage des cartes, pipelines Logstash CSV et JSON, recherche avec cache Redis,) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 697.0 Tm (historique MongoDB et API REST complete. Les chapitres du Sprint 1 restent conserves.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 690.0 m 543 690.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 655.0 Tm (Sprint 3 - Backend) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (Ce que j'ai fait, et pourquoi) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 602.5 Tm (Ce sprint branche l'application sur les trois services d'infrastructure et ouvre les routes que le) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 587.0 Tm (frontend utilisera au Sprint 4. L'idée : **l'upload dépose un fichier, Logstash l'indexe, la) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 571.5 Tm (recherche le retrouve, et l'API expose tout le reste**.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 548.0 Tm (Ticket | Fichier\(s\) | Explication simple) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 533.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 519.0 Tm (ELK-17 | `config.py`, `services/es_client.py`, `services/mongo_client.py`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 504.5 Tm (`services/redis_client.py` | J'ai regroupé toutes les connexions dans un dossier `services/`.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 490.0 Tm (`config.py` lit le `.env` une seule fois. Elasticsearch construit les requêtes et les stats,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 475.5 Tm (MongoDB enregistre les fichiers et les recherches, Redis met en cache les résultats et limite le) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 461.0 Tm (débit.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 446.5 Tm (ELK-18 | `logstash/pipeline/csv.conf` | Pipeline dédié aux transactions CSV : lecture avec) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 432.0 Tm (en-tête, conversion des nombres, date ISO, enrichissement `payment_incident` / `normal`, et) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 417.5 Tm (erreurs de parsing écrites dans un fichier séparé au lieu de perdre la ligne.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 403.0 Tm (ELK-19 | `logstash/pipeline/json.conf` | Pipeline dédié aux JSON \(erreurs, navigation, fraude\).) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 388.5 Tm (Il classe les événements avec `fraud_suspected`, `application_error` ou `navigation` selon le) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 374.0 Tm (contenu. L'ancien pipeline unique du Sprint 2 a été remplacé par ces deux fichiers.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 359.5 Tm (ELK-20 | `routes/upload.py` | `POST /api/v1/upload` vérifie l'extension et la taille \(100 Mo\),) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 345.0 Tm (masque les numéros de carte, montre les 10 premières lignes, copie le fichier dans le volume) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 330.5 Tm (`watched` et enregistre ses métadonnées dans MongoDB. Réponse : `202 Accepted`.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 316.0 Tm (ELK-21 | `routes/search.py` | `GET /api/v1/logs` accepte `q`, `level`, `service`, `from`, `to`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 301.5 Tm (`page`, `size`. La requête passe par le cache Redis \(5 minutes\) avant d'atteindre Elasticsearch,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 287.0 Tm (puis l'historique est enregistré dans MongoDB.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 272.5 Tm (ELK-22 | `routes/api.py`, `app.py` | Ajout de `GET /api/v1/files`, `GET /api/v1/stats` et `GET) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 258.0 Tm (/api/v1/logs/<id>`. `app.py` enregistre les trois blueprints et garde `/` et `/health`.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 224.0 Tm (Contrôles effectués ici) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 202.5 Tm (- `python -m py_compile` sur tous les nouveaux fichiers Python : **OK**) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 187.0 Tm (- Syntaxe des deux pipelines Logstash : fichiers créés dans `logstash/pipeline/` et chargés) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 171.5 Tm (automatiquement par le conteneur \(dossier monté en lecture seule\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 156.0 Tm (- Tests écrits dans `tests/test_api.py` : santé, accueil, refus d'extension, upload valide, repli) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 140.5 Tm (quand les services sont arrêtés) Tj ET
+BT /F2 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 120.0 Tm (Les tests n'ont pas pu être exécutés ici car Flask et pytest ne sont pas installés sur la machine) Tj ET
+BT /F2 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 104.5 Tm (hôte. Ils le seront dans le conteneur \(`requirements.txt`\) et au Sprint 6 avec la couverture.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 74.5 Tm (Circuit complet) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 31) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Length 2903 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 781.0 Tm (utilisateur) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 771.0 Tm (   | POST /api/v1/upload) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 761.0 Tm (   v) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 751.0 Tm (webapp \(validation + masquage PAN\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 741.0 Tm (   | fichier dans /app/watched) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 731.0 Tm (   v) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 721.0 Tm (Logstash csv.conf / json.conf) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 711.0 Tm (   | index logs-YYYY.MM.DD) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 701.0 Tm (   v) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 691.0 Tm (Elasticsearch <---- webapp \(GET /api/v1/logs, /stats, /logs/:id\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 681.0 Tm (   |                 ^) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 671.0 Tm (   |                 | cache Redis \(5 min\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 661.0 Tm (   v                 |) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 651.0 Tm (Kibana            MongoDB \(fichiers + historique\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 619.0 Tm (Lien avec les exigences) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 594.5 Tm (Exigence | Prise en charge) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 580.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 565.5 Tm (F01-F04 | `routes/upload.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 551.0 Tm (F06 | `services/mongo_client.py` \(`files`\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 536.5 Tm (F07 | `elasticsearch/index-template.json` + `services/es_client.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 522.0 Tm (F08 | `logstash/pipeline/csv.conf` et `json.conf`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 507.5 Tm (F11-F12 | `routes/search.py` \(pagination 50, filtres, tri par date\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 493.0 Tm (F13 | `services/mongo_client.py` \(`searches`\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 478.5 Tm (F14 | `routes/api.py` \(logs, logs/:id, files, stats\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 464.0 Tm (F17 | `services/redis_client.py` \(cache + rate limit\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 430.0 Tm (Ce que cela prépare) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 408.5 Tm (Le Sprint 4 consommera ces routes depuis les pages Bootstrap/Chart.js. Aucune URL ne changera : les) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 393.0 Tm (maquettes du Sprint 1 pointent déjà vers `/api/v1/upload`, `/api/v1/logs` et `/api/v1/stats`.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 32) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Length 802 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (PARTIE 4 - SPRINT 4 \(TERMINE\)) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Frontend et Kibana) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (Tickets ELK-24 a ELK-29 : 6 stories passees en Done, 22 story points. Chapitre 9 :) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (layout Bootstrap 5, 4 KPI, graphiques Chart.js, upload avec progression, recherche) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (paginee, export CSV, 3 visualisations Kibana exportees et page iframe.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 33) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Length 5803 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 9 - Sprint 4 : Frontend et Kibana) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre montre comment les maquettes deviennent de vraies pages : layout Bootstrap, 4 KPI,) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (graphiques Chart.js, upload avec progression, recherche paginee, export CSV, dashboard Kibana) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 697.0 Tm (importable et integration par iframe.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 690.0 m 543 690.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 655.0 Tm (Sprint 4 - Frontend et Kibana) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (Ce que j'ai fait, et pourquoi) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 602.5 Tm (Ce sprint rend le projet **visible**. Le Sprint 3 fournissait des routes JSON ; ici je crée les) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 587.0 Tm (pages que l'utilisateur ouvre réellement. J'ai transformé les 5 maquettes HTML du Sprint 1 en vrais) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 571.5 Tm (templates Jinja2 qui appellent l'API.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 548.0 Tm (Ticket | Fichier\(s\) | Explication simple) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 533.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 519.0 Tm (ELK-24 | `templates/base.html`, `templates/index.html`, `static/css/app.css`, `routes/pages.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 504.5 Tm (| `base.html` contient la barre de navigation et le layout Bootstrap identique sur toutes les) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 490.0 Tm (pages. La page d'accueil affiche 4 statistiques prises dans `/api/v1/stats`. Le CSS ajoute la) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 475.5 Tm (grille responsive et la zone de dépôt.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 461.0 Tm (ELK-25 | `static/js/app.js` \(fonction `loadDashboard`\), `templates/index.html` |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 446.5 Tm (`loadDashboard\(\)` remplit les 4 KPI, dessine 2 graphiques avec Chart.js \(courbe de volume et) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 432.0 Tm (camembert des niveaux\) et affiche les 5 derniers logs dans un tableau.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 417.5 Tm (ELK-26 | `templates/upload.html`, `app.js` \(`setupUpload`, `uploadFile`\) | Le dépôt par) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 403.0 Tm (glisser-déposer envoie le fichier avec `XMLHttpRequest` pour afficher un vrai pourcentage de) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 388.5 Tm (progression. Après réponse, l'aperçu des 10 lignes et la liste des fichiers récents s'affichent.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 374.0 Tm (ELK-27 | `templates/search.html`, `app.js` \(`setupSearch`, `showDetail`, `exportCSV`\) | Le) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 359.5 Tm (formulaire envoie les filtres à `/api/v1/logs`. Les résultats sont paginés par 50, un bouton ") Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 345.0 Tm (Détail " ouvre une modale avec le JSON complet, et " Exporter CSV " télécharge les résultats) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 330.5 Tm (courants.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 316.0 Tm (ELK-28 | `kibana/dashboard.ndjson` | J'ai exporté 3 visualisations et un tableau de bord :) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 301.5 Tm (volume par jour, erreurs par service, répartition du score de fraude. Le fichier `.ndjson`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 287.0 Tm (s'importe dans Kibana via *Stack Management -> Saved Objects -> Import*.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 272.5 Tm (ELK-29 | `templates/kibana.html`, `templates/live.html`, `templates/alerts.html`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 258.0 Tm (`routes/pages.py` | La page Kibana intègre le dashboard par iframe. Les pages Alertes et Live) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 243.5 Tm (ont leur structure et appellent déjà les endpoints ; le module fonctionnel arrivera au Sprint 5.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 229.0 Tm (Les tests responsive sont préparés dans le CSS \(`@media max-width:576px`\).) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 195.0 Tm (Circuit d'une page vers les données) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 173.0 Tm (navigateur  --GET / -->  Flask routes/pages.py --> templates/base.html + index.html) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 163.0 Tm (                                      |) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 153.0 Tm (                                      +-- JS app.js --GET /api/v1/stats--> Elasticsearch + MongoDB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 143.0 Tm (                                      +-- JS app.js --GET /api/v1/logs --> Elasticsearch \(cache Redis\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 133.0 Tm (                                      +-- JS app.js --POST /api/v1/upload -> webapp -> watched/) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 101.0 Tm (Commandes pour vérifier) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 79.0 Tm (docker compose up --build) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 69.0 Tm (# Ouvrir http://localhost:8000 puis les onglets Upload, Recherche, Historique, Kibana) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 59.0 Tm (# Importer kibana/dashboard.ndjson dans Kibana \(http://localhost:5601\)) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 34) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Length 2025 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 772.5 Tm (Contrôles effectués ici : compilation Python de tous les fichiers, validation de `docker compose) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 757.0 Tm (config`, correction du test d'accueil pour la page HTML. Le rendu visuel final doit être vérifié) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 741.5 Tm (dans le navigateur \(aucun navigateur installé dans cet environnement\).) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 711.5 Tm (Lien avec les exigences) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 687.0 Tm (Exigence | Prise en charge) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 672.5 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 658.0 Tm (F09, F10, F15 | `templates/base.html`, `static/css/app.css` \(responsive Bootstrap 5\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 643.5 Tm (F01-F04 | `templates/upload.html` + `app.js`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 629.0 Tm (F11, F12 | `templates/search.html` + `setupSearch\(\)`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 614.5 Tm (F16 | `templates/history.html` + `loadSearches\(\)`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 600.0 Tm (F19 | `templates/alerts.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 585.5 Tm (F10 | `kibana/dashboard.ndjson` + `templates/kibana.html`) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 551.5 Tm (Ce que cela prépare) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 530.0 Tm (Le Sprint 5 branchera les pages Alertes et Live sur un worker d'alerting et un flux temps réel. Les) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 514.5 Tm (pages existent déjà : il suffira de remplir les endpoints `/api/v1/alert-rules`, `/api/v1/alerts`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 499.0 Tm (et la socket WebSocket.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 35) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Length 801 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (PARTIE 5 - SPRINT 5 \(TERMINE\)) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Fonctionnalites avancees) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (Tickets ELK-31 a ELK-36 : 6 stories passees en Done, 39 story points. Chapitre 10 :) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (authentification et roles avec sessions Redis, documentation Swagger, regles) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (d'alerte, worker de notification, WebSocket et compteurs temps reel.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 36) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Length 5752 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 10 - Sprint 5 : Fonctionnalites avancees) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre explique la securite \(mot de passe hache et session Redis\), la documentation) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (Swagger, le module G qui surveille les seuils et previent par email ou webhook, et le module H) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 697.0 Tm (qui pousse les logs en direct par WebSocket.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 690.0 m 543 690.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 655.0 Tm (Sprint 5 - Fonctionnalités avancées) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (Ce que j'ai fait, et pourquoi) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 602.5 Tm (Ce sprint ajoute les deux modules avancés du cahier des charges et la sécurité. L'idée : **savoir) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 587.0 Tm (qui utilise la plateforme, prévenir quand quelque chose tourne mal, et voir les logs vivre en) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 571.5 Tm (direct**.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 548.0 Tm (Ticket | Fichier\(s\) | Explication simple) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 533.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 519.0 Tm (ELK-31 | `routes/auth.py`, `templates/login.html`, `requirements.txt` \(redis\) | Les utilisateurs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 504.5 Tm (sont dans MongoDB avec un mot de passe haché \(PBKDF2 + sel\). À la connexion, un token aléatoire) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 490.0 Tm (est créé et stocké dans Redis avec une expiration d'une heure. Le décorateur `require_role`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 475.5 Tm (protège les routes selon le rôle \(admin, analyste, métier\).) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 461.0 Tm (ELK-32 | `services/redis_client.py` \(Sprint 3\), `docs/openapi.yaml` | Le cache des requêtes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 446.5 Tm (Elasticsearch existe depuis le Sprint 3 \(clé SHA-256 des paramètres, TTL 5 min\). J'ajoute) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 432.0 Tm (maintenant la documentation Swagger : 15 routes décrites avec leurs paramètres et réponses dans) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 417.5 Tm (`docs/openapi.yaml`.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 403.0 Tm (ELK-33 | `services/alert_service.py` \(fonctions `init_rules`, `list_rules`, `create_rule`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 388.5 Tm (`toggle_rule`\) | 3 règles par défaut sont insérées dans MongoDB : pic d'erreurs de paiement,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 374.0 Tm (score de fraude élevé, ralentissement API. On peut en créer d'autres via `POST) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 359.5 Tm (/api/v1/alert-rules` et les activer/désactiver.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 345.0 Tm (ELK-34 | `services/alert_service.py` \(`evaluate_rules`, `notify`\), `worker/alerting_worker.py`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 330.5 Tm (`docker-compose.yml` \(`alert-worker`\) | Le worker tourne dans son propre conteneur et vérifie) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 316.0 Tm (les règles toutes les 30 s. Si un seuil est dépassé, il compte dans Elasticsearch, respecte un) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 301.5 Tm (cooldown de 900 s dans Redis, envoie un email et/ou un webhook, et écrit l'alerte dans MongoDB.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 287.0 Tm (La page `alerts.html` affiche le résultat.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 272.5 Tm (ELK-35 | `app.py` \(route `/ws/logs`\), `static/js/app.js` \(`setupLive`\), `routes/api.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 258.0 Tm (\(`/api/v1/live/stats`\) | Une connexion WebSocket pousse le dernier log dès qu'il change. Un) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 243.5 Tm (compteur Redis `live:count` indique combien de logs ont été envoyés. Si le WebSocket n'est pas) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 229.0 Tm (disponible, la page retombe automatiquement sur un polling HTTP de 2 s.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 214.5 Tm (ELK-36 | `templates/live.html`, `templates/alerts.html` \(Sprint 4\), `app.js` \(`setupLive`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 200.0 Tm (`loadAlerts`\) | La page Live Logs affiche les logs reçus avec pause, filtre par niveau et) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 185.5 Tm (compteur. La page Alertes affiche les règles et les alertes déclenchées avec les canaux) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 171.0 Tm (utilisés.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 137.0 Tm (Circuit de l'alerte) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 115.0 Tm (worker \(toutes les 30 s\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 105.0 Tm (  | lit les règles dans MongoDB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 95.0 Tm (  | compte les occurrences dans Elasticsearch \(fenêtre 5 ou 10 min\)) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 85.0 Tm (  | seuil dépassé ?) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 75.0 Tm (  |   oui -> cooldown Redis 900 s -> email + webhook -> alerte dans MongoDB) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 65.0 Tm (  |                                      |) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 37) Tj ET
+endstream
+endobj
+42 0 obj
+<< /Length 3283 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 781.0 Tm (  |                                      v) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 771.0 Tm (  |                            page /alerts \(API /api/v1/alerts\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 739.0 Tm (Circuit du temps réel) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 717.0 Tm (Elasticsearch --\(polling 2 s\)--> websocket /ws/logs --> navigateur /live) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 707.0 Tm (                                        |) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 697.0 Tm (                                        +--> Redis live:count --> /api/v1/live/stats) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 665.0 Tm (Pour vérifier chez toi) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 643.0 Tm (docker compose up --build) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 633.0 Tm (# Créer un compte : POST /api/v1/register {"username":"admin","password":"admin123","role":"admin"}) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 623.0 Tm (# Se connecter : POST /api/v1/login) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 613.0 Tm (# Ouvrir http://localhost:8000/login puis /live et /alerts) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 603.0 Tm (# Voir la doc Swagger : docs/openapi.yaml) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 580.5 Tm (Contrôles effectués ici : compilation Python de tous les fichiers, validation `docker compose) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 565.0 Tm (config` avec le nouveau service `alert-worker`. Les notifications réelles nécessitent les variables) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.5 Tm (`SMTP_HOST` et `WEBHOOK_URL` dans `.env` ; sans elles, le worker enregistre quand même l'alerte) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 534.0 Tm (avec `notified: false`.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 504.0 Tm (Lien avec les exigences) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 479.5 Tm (Exigence | Prise en charge) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 465.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 450.5 Tm (F18 - authentification et rôles | `routes/auth.py`, `templates/login.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 436.0 Tm (F17 - cache Redis | `services/redis_client.py` + `docs/openapi.yaml`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 421.5 Tm (F19 - alerting | `services/alert_service.py`, `worker/alerting_worker.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 407.0 Tm (F20 - temps réel | `/ws/logs`, `templates/live.html`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 392.5 Tm (Cooldown / webhook | `ALERT_COOLDOWN`, `WEBHOOK_URL`, `notify\(\)`) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 358.5 Tm (Ce que cela prépare) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 337.0 Tm (Le Sprint 6 ajoutera les tests de non-régression, la documentation finale, les slides et la vidéo) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 321.5 Tm (de démonstration, puis vérifiera le démarrage sur machine vierge.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 38) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Length 795 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (PARTIE 6 - SPRINT 6 \(TERMINE\)) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Tests et finalisation) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (Tickets ELK-38 a ELK-41 : 4 stories passees en Done, 21 story points. Chapitres 11 a) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (13 : 16 tests pytest, documentation technique, 15 slides de soutenance et checklist) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 515.0 Tm (de rendu. Les 34 stories du projet sont toutes terminees.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 39) Tj ET
+endstream
+endobj
+44 0 obj
+<< /Length 5072 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 11 - Sprint 6 : Tests et finalisation) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce chapitre verrouille la qualite : 16 tests pytest, la matrice de tests, la documentation) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (technique finale et la liste des actions externes qui restent a faire.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (Sprint 6 - Tests et finalisation) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 640.0 Tm (Ce que j'ai fait, et pourquoi) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 618.5 Tm (Ce dernier sprint verrouille la qualité : **on vérifie que tout ce qui a été fait fonctionne encore) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 603.0 Tm (ensemble**, puis on prépare la soutenance et le rendu.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 579.5 Tm (Ticket | Fichier\(s\) | Explication simple) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 565.0 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 550.5 Tm (ELK-38 | `tests/test_api.py`, `tests/test_services.py`, `pytest.ini`, `requirements.txt` | J'ai) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 536.0 Tm (écrit 16 tests : pages HTML, santé, refus d'extension, upload valide, recherche en repli,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 521.5 Tm (statistiques en repli, endpoints d'alertes, compteur live, hachage des mots de passe,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 507.0 Tm (construction des requêtes Elasticsearch, clé de cache et générateur de logs. Les tests unitaires) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 492.5 Tm (n'ont besoin d'aucun service externe.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 478.0 Tm (ELK-39 | `LIVRABLES-S1-S2-S3-S4-S5-S6.pdf`, `docs/openapi.yaml`, `README.md` | Le PDF cumulatif) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 463.5 Tm (est la documentation technique : il contient les 6 sprints, les schémas C4, les modèles de) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 449.0 Tm (données, les commandes et le guide du professeur. Il dépasse les 15 pages demandées. La doc) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 434.5 Tm (Swagger complète l'API.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 420.0 Tm (ELK-40 | `docs/61-slides-soutenance.md`, `docs/30-guide-questions-professeur.md` | J'ai préparé) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 405.5 Tm (15 slides avec le texte à dire, le déroulé de la démo et le plan de répétition pour une) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 391.0 Tm (présentation de 20 minutes. Le guide des 20 questions sert pour les réponses après l'exposé.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 376.5 Tm (ELK-41 | `README.md`, `.env.example`, `.gitignore`, `docker-compose.yml`,) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 362.0 Tm (`docs/62-checklist-rendu.md` | Nettoyage final : aucun secret dans Git, tous les services ont un) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 347.5 Tm (healthcheck et un `restart`, les volumes sont nommés, la checklist de rendu liste chaque) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 333.0 Tm (vérification à faire avant de déposer le projet.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 299.0 Tm (Comment lancer les tests) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 277.0 Tm (pip install -r requirements.txt) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 267.0 Tm (pytest) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 244.5 Tm (Résultat attendu : 16 tests réussis sans Docker \(les tests unitaires et les repli des routes sont) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 229.0 Tm (isolés\). Les tests d'intégration complète se font avec `docker compose up --build` puis ouverture) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 213.5 Tm (des pages.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 183.5 Tm (Matrice de tests) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 159.0 Tm (Niveau | Ce qui est couvert | Fichier) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 144.5 Tm (--- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 130.0 Tm (Unitaire | hash PBKDF2, requêtes ES, clé de cache, générateur | `tests/test_services.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 115.5 Tm (API | `/health`, `/`, `/upload`, `/logs`, `/stats`, `/alerts`, `/live/stats` |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 101.0 Tm (`tests/test_api.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 86.5 Tm (Interface | 8 pages HTML rendues sans erreur | `tests/test_api.py`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 72.0 Tm (Navigateur | responsive 375 px / 768 px / 1440 px, démo manuelle | `docs/62-checklist-rendu.md`) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 40) Tj ET
+endstream
+endobj
+45 0 obj
+<< /Length 1767 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 778.5 Tm (Intégration | `docker compose up`, import Kibana, upload puis recherche |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 764.0 Tm (`docs/62-checklist-rendu.md`) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 730.0 Tm (Ce qui reste à faire par toi \(actions externes\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 708.5 Tm (1. Lancer `docker compose up --build` sur ta machine et confirmer les 7 conteneurs en healthy.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 693.0 Tm (2. Importer `kibana/dashboard.ndjson` dans Kibana.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 677.5 Tm (3. Créer le dépôt GitHub et pousser \(`git remote add origin ...` puis `git push -u origin main`\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 662.0 Tm (4. Remplir `.env` avec tes vraies valeurs \(SMTP, webhook\) sans le committer.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 646.5 Tm (5. Faire signer `docs/validation-architecture.md` par l'encadrant.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 631.0 Tm (6. Enregistrer la vidéo de démonstration et répéter les 20 minutes.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 601.0 Tm (Bilan) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 579.5 Tm (Les 6 sprints du cahier des charges sont réalisés : 34 stories, 158 story points, tous les tickets) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 564.0 Tm (`ELK-3` à `ELK-41` passés en Done au fur et à mesure, et un PDF cumulatif qui explique chaque) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 548.5 Tm (choix.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 41) Tj ET
+endstream
+endobj
+46 0 obj
+<< /Length 5730 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 12 - Slides de soutenance) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (15 slides avec le texte a dire, le deroule de la demonstration de 5 minutes et le plan de) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (repetition pour presenter en 20 minutes.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (Slides de soutenance - 20 minutes) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 649.5 Tm (15 slides, environ 1 minute chacune, plus 5 minutes de démonstration et de questions. Le texte) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 634.0 Tm (entre guillemets est ce que tu peux dire à l'oral.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 610.5 Tm (# | Titre | Ce que tu dis | À montrer à l'écran) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 596.0 Tm (--- | --- | --- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 581.5 Tm (1 | Introduction | " Bonjour, je présente ELK E-Commerce Monitoring, une plateforme de) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 567.0 Tm (centralisation et d'analyse des logs e-commerce. " | Page d'accueil) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 552.5 Tm (2 | Problème | " Sans centralisation, les erreurs de paiement et la fraude sont visibles trop) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 538.0 Tm (tard dans chaque service. " | Wireframe accueil) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 523.5 Tm (3 | Objectifs | " Centraliser, rechercher, visualiser, alerter et suivre les logs en temps réel.) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 509.0 Tm (" | Liste F01-F20) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 494.5 Tm (4 | Scénario A | " J'ai retenu le scénario e-commerce car il donne des KPI métier concrets et un) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 480.0 Tm (cas d'alerte réaliste. " | `docs/00-scenario-A-et-repo.md`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 465.5 Tm (5 | Acteurs | " Quatre acteurs : administrateur, analyste, métier et système d'alerting. " |) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 451.0 Tm (Diagramme des cas d'utilisation) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 436.5 Tm (6 | Analyse | " L'analyse fonctionnelle contient 20 exigences ; l'analyse non fonctionnelle) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 422.0 Tm (couvre performance, sécurité et observabilité. " | `docs/01-analyse-fonctionnelle.md`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 407.5 Tm (7 | Architecture C4 | " Vue contexte, conteneurs et composants : la webapp parle à) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 393.0 Tm (Elasticsearch, MongoDB et Redis. " | `docs/03-architecture-c4.md`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 378.5 Tm (8 | Déploiement | " Sept conteneurs, un réseau bridge et cinq volumes nommés. Un seul `docker) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 364.0 Tm (compose up`. " | `docker-compose.yml`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 349.5 Tm (9 | Données | " Un template `logs-*` pour Elasticsearch, des collections MongoDB et des clés) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 335.0 Tm (Redis. " | `docs/04-sequences-et-modeles-donnees.md`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 320.5 Tm (10 | Backend | " L'upload valide et masque les cartes, deux pipelines Logstash séparent CSV et) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 306.0 Tm (JSON, la recherche passe par le cache Redis. " | `/api/v1/upload`, `/api/v1/logs`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 291.5 Tm (11 | Frontend | " Cinq pages réelles en Bootstrap 5 et Chart.js, plus l'iframe Kibana. " | Page) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 277.0 Tm (recherche et détail) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 262.5 Tm (12 | Kibana | " Trois visualisations exportées : volume, erreurs par service, score de fraude. ") Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 248.0 Tm (| Dashboard Kibana) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 233.5 Tm (13 | Modules avancés | " Module G : règles, worker et notifications. Module H : WebSocket et) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 219.0 Tm (compteur de logs. " | `/alerts` et `/live`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 204.5 Tm (14 | Sécurité | " Mot de passe haché, session Redis d'une heure, rôles, masquage PCI et secrets) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 190.0 Tm (hors Git. " | `/login`, `.env.example`) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 175.5 Tm (15 | Bilan | " Six sprints, 34 tickets Done, 158 points, un PDF cumulatif de plus de 40 pages) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 161.0 Tm (avec le guide de réponses. " | PDF cumulatif) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 127.0 Tm (Démonstration \(5 minutes\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 105.5 Tm (1. `docker compose up --build` - montrer les conteneurs healthy.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 90.0 Tm (2. Ouvrir `http://localhost:8000` - montrer les 4 KPI et les graphiques.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 74.5 Tm (3. Aller sur Upload - déposer `data/logs_transactions.csv` - montrer la progression et l'aperçu.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 59.0 Tm (4. Aller sur Recherche - filtrer `ERROR` + `payment-api` - montrer le détail et l'export CSV.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 42) Tj ET
+endstream
+endobj
+47 0 obj
+<< /Length 1083 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 777.5 Tm (5. Ouvrir Kibana - montrer le dashboard importé.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 762.0 Tm (6. Aller sur Live et Alertes - montrer le flux et une règle active.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 732.0 Tm (Répétition) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 710.5 Tm (- Lire chaque slide à voix haute une fois \(environ 12 minutes\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 695.0 Tm (- Répéter la démo deux fois sans notes.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 679.5 Tm (- Réviser les 20 questions de `docs/30-guide-questions-professeur.md`.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 664.0 Tm (- Prévoir une réponse de 30 secondes maximum par question.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 648.5 Tm (- Vérifier que le PDF est ouvert sur la slide 15 avant les questions.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 43) Tj ET
+endstream
+endobj
+48 0 obj
+<< /Length 4115 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 13 - Checklist de rendu final) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Toutes les verifications a cocher avant de deposer : Git, tests, interface, livrables, Jira et) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (signature de l'encadrant.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 706.0 m 543 706.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 671.0 Tm (Checklist de rendu final) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 649.5 Tm (Coche chaque ligne avant de déposer le projet.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 619.5 Tm (Code et dépôt) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 598.0 Tm (- [x] `git init` fait sur `main`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 582.5 Tm (- [x] 7 commits \(S1, S1-PDF, S2, S3, S4, S5, S6\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 567.0 Tm (- [x] `.gitignore` exclut `.env`, `__pycache__`, `*.pyc`, données lourdes si besoin) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 551.5 Tm (- [x] `.env.example` ne contient aucun secret réel) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 536.0 Tm (- [x] `README.md` explique le démarrage et la structure) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 520.5 Tm (- [ ] `git remote add origin <URL GitHub>` puis `git push -u origin main` \(action personnelle\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 490.5 Tm (Tests) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 469.0 Tm (- [x] 16 tests pytest écrits dans `tests/`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 453.5 Tm (- [ ] `pip install -r requirements.txt && pytest` exécuté sur ta machine) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 438.0 Tm (- [ ] `docker compose up --build` : 7 conteneurs en `healthy`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 422.5 Tm (- [ ] Upload d'un CSV puis recherche : résultat visible) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 407.0 Tm (- [ ] Import de `kibana/dashboard.ndjson` et dashboard affiché) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 377.0 Tm (Interface) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 355.5 Tm (- [ ] Accueil : 4 KPI et 2 graphiques visibles) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 340.0 Tm (- [ ] Upload : progression et aperçu des 10 lignes) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 324.5 Tm (- [ ] Recherche : filtres, pagination, détail, export CSV) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 309.0 Tm (- [ ] Historique : onglets recherches et uploads) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 293.5 Tm (- [ ] Alertes : règles et alertes) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 278.0 Tm (- [ ] Live : logs en direct avec pause et filtre) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 262.5 Tm (- [ ] Responsive vérifié à 375 px, 768 px et 1440 px) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 232.5 Tm (Livrables) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 211.0 Tm (- [x] PDF cumulatif avec une page séparateur par sprint) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 195.5 Tm (- [x] Chapitre " Guide pour répondre au professeur ") Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 180.0 Tm (- [x] Documentation Swagger `docs/openapi.yaml`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 164.5 Tm (- [x] Slides de soutenance `docs/61-slides-soutenance.md`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 149.0 Tm (- [ ] Signature de `docs/validation-architecture.md` par l'encadrant) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 133.5 Tm (- [ ] Vidéo de démonstration enregistrée) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 103.5 Tm (Jira) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 82.0 Tm (- [x] 6 Epics créés) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 66.5 Tm (- [x] 34 Stories créées avec points, priorités, labels et parents) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 44) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Length 1012 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 777.5 Tm (- [x] Stories réparties dans les 6 sprints) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 762.0 Tm (- [x] Chaque sprint activé puis clos, tickets passés en Done avec commentaire) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 62 746.5 Tm (- [ ] Sprint 6 clos après le dernier contrôle \(fait par l'agent en fin de session\)) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 716.5 Tm (Commandes utiles) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 694.5 Tm (git status) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 684.5 Tm (git log --oneline) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 674.5 Tm (docker compose ps) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 664.5 Tm (docker compose logs -f alert-worker) Tj ET
+BT /F3 8 Tf 0.20 0.24 0.30 rg 1 0 0 1 58 654.5 Tm (pytest) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 45) Tj ET
+endstream
+endobj
+50 0 obj
+<< /Length 673 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 22 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 624.0 Tm (ANNEXE - SOUTENANCE) Tj ET
+BT /F2 17 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 583.0 Tm (Guide pour repondre au professeur) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 569.0 m 543 569.0 l S
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 549.0 Tm (20 questions que le professeur peut poser et une reponse courte pour chacune. Ouvre) Tj ET
+BT /F1 11 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 532.0 Tm (ce chapitre pendant la soutenance pour retrouver immediatement le raisonnement.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 46) Tj ET
+endstream
+endobj
+51 0 obj
+<< /Length 4752 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F2 20 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 756.0 Tm (CHAPITRE 14 - Guide pour répondre au professeur) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 748.0 m 543 748.0 l S
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 729.0 Tm (Ce dernier chapitre contient 20 questions que le professeur peut poser et une reponse courte) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 713.0 Tm (pour chacune. Il est fait pour etre lu avant la soutenance : tu peux ouvrir ce chapitre et) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 697.0 Tm (retrouver immediatement le raisonnement derriere chaque choix.) Tj ET
+0.80 0.83 0.87 RG 0.6 w 52 690.0 m 543 690.0 l S
+BT /F2 15 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 655.0 Tm (Guide - Répondre aux questions du professeur) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 633.5 Tm (Ce chapitre est fait pour t'aider à répondre à l'oral. Chaque question est suivie d'une réponse) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 618.0 Tm (courte, avec le mot-clé important en premier.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 588.0 Tm (1. Qu'est-ce que la stack ELK et pourquoi l'avoir choisie ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 566.5 Tm (**Réponse :** ELK = Elasticsearch, Logstash, Kibana. **Elasticsearch** stocke et recherche les logs) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 551.0 Tm (très vite, **Logstash** les collecte et les transforme, **Kibana** les visualise. Je l'ai choisie) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 535.5 Tm (parce que le cahier des charges l'impose et parce qu'elle couvre toute la chaîne : collecte ->) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 520.0 Tm (indexation -> recherche -> graphiques.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 490.0 Tm (2. Pourquoi le scénario A \(e-commerce\) ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 468.5 Tm (**Réponse :** Parce qu'il produit des logs variés \(commandes, paiements, erreurs, navigation,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 453.0 Tm (fraude\) et des KPI métier clairs : taux de conversion, abandon de panier, erreurs de paiement. Le) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 437.5 Tm (cas d'alerting est concret : un pic d'erreurs de paiement.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 407.5 Tm (3. Pourquoi Docker et Docker Compose ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 386.0 Tm (**Réponse :** Pour avoir un environnement identique partout et un seul lanceur : `docker compose) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 370.5 Tm (up`. Chaque service est indépendant, on peut le redémarrer seul, et les volumes gardent les données) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 355.0 Tm (même si on supprime les conteneurs.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 325.0 Tm (4. Quel est le rôle de chaque service ?) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 300.5 Tm (Service | Rôle en une phrase) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 286.0 Tm (--- | ---) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 271.5 Tm (webapp \(Flask\) | Interface web, upload, validation et API REST) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 257.0 Tm (Logstash | Lit les fichiers, transforme les logs et les envoie à Elasticsearch) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 242.5 Tm (Elasticsearch | Indexe et recherche les logs) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 228.0 Tm (Kibana | Affiche les graphiques et les tableaux de bord) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 213.5 Tm (MongoDB | Stocke les métadonnées des fichiers et l'historique des recherches) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 199.0 Tm (Redis | Cache les requêtes, garde les sessions et gère le cooldown des alertes) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 184.5 Tm (worker d'alerting | Vérifie les règles et envoie les notifications \(Sprint 5\)) Tj ET
+BT /F3 8.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 170.0 Tm (nginx | Reverse proxy optionnel) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 136.0 Tm (5. Comment un fichier CSV arrive-t-il jusqu'à Kibana ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 114.5 Tm (**Réponse :** En 6 étapes :) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 99.0 Tm (1. l'utilisateur dépose le fichier dans la webapp \(`POST /api/v1/upload`\) ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 83.5 Tm (2. la webapp vérifie l'extension, la taille et affiche les 10 premières lignes ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 68.0 Tm (3. elle copie le fichier dans le dossier partagé `watched` ;) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 47) Tj ET
+endstream
+endobj
+52 0 obj
+<< /Length 4917 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 777.5 Tm (4. Logstash détecte le fichier, parse les colonnes, convertit les nombres et envoie les documents) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 762.0 Tm (;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 746.5 Tm (5. Elasticsearch les indexe dans `logs-AAAA.MM.JJ` ;) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 60 731.0 Tm (6. Kibana lit l'index pattern `logs-*` et affiche les résultats.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 701.0 Tm (6. Pourquoi avoir deux pipelines Logstash ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 679.5 Tm (**Réponse :** Parce que les formats sont différents. Le pipeline **CSV** gère les colonnes séparées) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 664.0 Tm (par des virgules avec en-tête. Le pipeline **JSON** lit directement des objets. Séparer les deux) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 648.5 Tm (permet d'avoir une gestion d'erreurs adaptée à chaque format.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 618.5 Tm (7. Pourquoi MongoDB ET Redis en plus d'Elasticsearch ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 597.0 Tm (**Réponse :** Ce ne sont pas les mêmes rôles. Elasticsearch sert à **rechercher les logs**. MongoDB) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 581.5 Tm (stocke les **données d'application** : fichiers uploadés, historique des recherches, règles) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 566.0 Tm (d'alerte. Redis sert au **cache** et aux **données temporaires** : sessions, limitation de débit,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 550.5 Tm (cooldown des alertes.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 520.5 Tm (8. Comment fonctionne la recherche et pourquoi est-elle rapide ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 499.0 Tm (**Réponse :** La webapp construit une requête Elasticsearch avec le texte libre et les filtres) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 483.5 Tm (\(niveau, service, dates\). Avant d'interroger Elasticsearch, elle regarde dans Redis avec une clé) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 468.0 Tm (calculée à partir des paramètres. Si le résultat est en cache, on le renvoie directement \(TTL de 5) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 452.5 Tm (minutes\). La pagination est de 50 résultats, triés par date décroissante.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 422.5 Tm (9. Comment l'upload est-il sécurisé ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 401.0 Tm (**Réponse :** Trois contrôles : extension autorisée \(`.csv`, `.json`, `.txt`\), taille maximale 100) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 385.5 Tm (Mo, et masquage des numéros de carte bancaire par une regex avant l'écriture du fichier. Les) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 370.0 Tm (secrets sont dans `.env`, jamais dans Git.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 340.0 Tm (10. Où sont stockées les données ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 318.5 Tm (**Réponse :** Dans cinq volumes Docker nommés : `esdata` pour Elasticsearch, `mongodata` pour) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 303.0 Tm (MongoDB, `redisdata` pour Redis, `watched` pour les fichiers déposés et `data` pour les données) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 287.5 Tm (générées et les erreurs de parsing.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 257.5 Tm (11. Quels indicateurs métier sont suivis ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 236.0 Tm (**Réponse :** Le taux de conversion, le taux d'abandon de panier, le temps moyen de traitement des) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 220.5 Tm (commandes, le nombre d'erreurs par service et la détection des pics de trafic. Ils sont affichés) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 205.0 Tm (sur la page d'accueil et dans Kibana.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 175.0 Tm (12. Comment fonctionne le module G \(alerting\) ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 153.5 Tm (**Réponse :** Le worker lit les règles dans MongoDB, interroge Elasticsearch toutes les 30) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 138.0 Tm (secondes, compare le nombre d'erreurs au seuil, respecte un cooldown dans Redis, puis envoie un) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 122.5 Tm (email et un webhook. L'alerte est ensuite visible dans le tableau de bord.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 92.5 Tm (13. Comment fonctionne le module H \(temps réel\) ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 71.0 Tm (**Réponse :** Une connexion WebSocket pousse les nouveaux logs toutes les 2 secondes vers la page) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 48) Tj ET
+endstream
+endobj
+53 0 obj
+<< /Length 3968 >>
+stream
+BT /F2 8 Tf 0.35 0.42 0.55 rg 1 0 0 1 52 810 Tm (ELK E-Commerce Monitoring - Livrables complets S1 a S6) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 777.5 Tm (Live Logs. L'utilisateur peut mettre en pause et filtrer par niveau, avec des alertes visuelles) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 762.0 Tm (quand le seuil est dépassé.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 732.0 Tm (14. Quels sont les critères de recette ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 710.5 Tm (**Réponse :** `docker compose up` sans erreur, upload d'un CSV visible dans Elasticsearch en moins) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 695.0 Tm (de 10 secondes, recherche filtrée correcte, métadonnées dans MongoDB, dashboard Kibana exporté,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 679.5 Tm (pages responsive sans erreur JavaScript, au moins deux modules avancés et démarrage sur machine) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 664.0 Tm (vierge avec le README.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 634.0 Tm (15. Quel est l'état d'avancement ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 612.5 Tm (**Réponse :** Les 6 sprints sont terminés : analyse, infrastructure, backend, frontend/Kibana,) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 597.0 Tm (modules avancés \(alerting + temps réel\), puis tests, documentation et soutenance. Les 34 tickets) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 581.5 Tm (sont Done dans Jira et le PDF cumulatif contient toutes les explications.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 551.5 Tm (16. Quelle est la différence entre un Epic et un Sprint dans Jira ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 530.0 Tm (**Réponse :** L'Epic représente un lot fonctionnel \(un sprint complet\), le Sprint est la période de) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 514.5 Tm (travail pendant laquelle on réalise les tickets. Chaque story est rattachée à un Epic et placée) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 499.0 Tm (dans un Sprint, avec des story points et une priorité.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 469.0 Tm (17. Que faire si Elasticsearch consomme trop de mémoire ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 447.5 Tm (**Réponse :** Je limite le heap Java dans le docker-compose avec `ES_JAVA_OPTS=-Xms512m -Xmx512m`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 432.0 Tm (et je prévois au moins 4 Go de RAM pour Docker.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 402.0 Tm (18. Comment relancer le projet sur une machine vierge ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 380.5 Tm (**Réponse :** `copy .env.example .env`, puis `python scripts/generate_logs.py -n 200`, puis `docker) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 365.0 Tm (compose up --build`. Ensuite j'ouvre `http://localhost:8000` et `http://localhost:5601`.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 335.0 Tm (19. Quelle a été la difficulté principale ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 313.5 Tm (**Réponse :** Coordonner les dépendances entre services : Elasticsearch doit être healthy avant) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 298.0 Tm (Kibana et Logstash, MongoDB et Redis avant la webapp. J'ai résolu ça avec les `depends_on`) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 282.5 Tm (conditionnés par les healthchecks.) Tj ET
+BT /F2 12 Tf 0.12 0.32 0.62 rg 1 0 0 1 52 252.5 Tm (20. Pourquoi ce PDF ?) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 231.0 Tm (**Réponse :** Parce qu'il regroupe tous les livrables et le raisonnement derrière chaque choix.) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 215.5 Tm (Quand le professeur demande pourquoi j'ai fait quelque chose, je peux ouvrir le chapitre) Tj ET
+BT /F1 9.5 Tf 0.12 0.16 0.22 rg 1 0 0 1 52 200.0 Tm (correspondant et montrer l'explication.) Tj ET
+BT /F1 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 52 30 Tm (Page 49) Tj ET
+endstream
+endobj
+54 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 5 0 R >>
+endobj
+55 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 6 0 R >>
+endobj
+56 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 7 0 R >>
+endobj
+57 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 8 0 R >>
+endobj
+58 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 9 0 R >>
+endobj
+59 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 10 0 R >>
+endobj
+60 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 11 0 R >>
+endobj
+61 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 12 0 R >>
+endobj
+62 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 13 0 R >>
+endobj
+63 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 14 0 R >>
+endobj
+64 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 15 0 R >>
+endobj
+65 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 16 0 R >>
+endobj
+66 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 17 0 R >>
+endobj
+67 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 18 0 R >>
+endobj
+68 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 19 0 R >>
+endobj
+69 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 20 0 R >>
+endobj
+70 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 21 0 R >>
+endobj
+71 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 22 0 R >>
+endobj
+72 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 23 0 R >>
+endobj
+73 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 24 0 R >>
+endobj
+74 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 25 0 R >>
+endobj
+75 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 26 0 R >>
+endobj
+76 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 27 0 R >>
+endobj
+77 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 28 0 R >>
+endobj
+78 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 29 0 R >>
+endobj
+79 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 30 0 R >>
+endobj
+80 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 31 0 R >>
+endobj
+81 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 32 0 R >>
+endobj
+82 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 33 0 R >>
+endobj
+83 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 34 0 R >>
+endobj
+84 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 35 0 R >>
+endobj
+85 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 36 0 R >>
+endobj
+86 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 37 0 R >>
+endobj
+87 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 38 0 R >>
+endobj
+88 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 39 0 R >>
+endobj
+89 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 40 0 R >>
+endobj
+90 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 41 0 R >>
+endobj
+91 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 42 0 R >>
+endobj
+92 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 43 0 R >>
+endobj
+93 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 44 0 R >>
+endobj
+94 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 45 0 R >>
+endobj
+95 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 46 0 R >>
+endobj
+96 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 47 0 R >>
+endobj
+97 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 48 0 R >>
+endobj
+98 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 49 0 R >>
+endobj
+99 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 50 0 R >>
+endobj
+100 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 51 0 R >>
+endobj
+101 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 52 0 R >>
+endobj
+102 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 2 0 R /F2 3 0 R /F3 4 0 R >> >> /Contents 53 0 R >>
+endobj
+xref
+0 103
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000462 00000 n 
+0000000564 00000 n 
+0000000659 00000 n 
+0000005465 00000 n 
+0000006713 00000 n 
+0000007702 00000 n 
+0000011954 00000 n 
+0000012409 00000 n 
+0000016875 00000 n 
+0000021927 00000 n 
+0000027620 00000 n 
+0000032462 00000 n 
+0000036930 00000 n 
+0000040142 00000 n 
+0000044673 00000 n 
+0000049994 00000 n 
+0000052425 00000 n 
+0000058610 00000 n 
+0000065533 00000 n 
+0000069867 00000 n 
+0000071740 00000 n 
+0000077272 00000 n 
+0000083271 00000 n 
+0000088215 00000 n 
+0000092835 00000 n 
+0000093142 00000 n 
+0000097396 00000 n 
+0000101939 00000 n 
+0000103339 00000 n 
+0000104171 00000 n 
+0000109843 00000 n 
+0000113186 00000 n 
+0000114024 00000 n 
+0000119521 00000 n 
+0000122477 00000 n 
+0000123331 00000 n 
+0000129187 00000 n 
+0000131265 00000 n 
+0000132118 00000 n 
+0000137923 00000 n 
+0000141259 00000 n 
+0000142106 00000 n 
+0000147231 00000 n 
+0000149051 00000 n 
+0000154834 00000 n 
+0000155970 00000 n 
+0000160138 00000 n 
+0000161203 00000 n 
+0000161928 00000 n 
+0000166733 00000 n 
+0000171703 00000 n 
+0000175724 00000 n 
+0000175871 00000 n 
+0000176018 00000 n 
+0000176165 00000 n 
+0000176312 00000 n 
+0000176459 00000 n 
+0000176607 00000 n 
+0000176755 00000 n 
+0000176903 00000 n 
+0000177051 00000 n 
+0000177199 00000 n 
+0000177347 00000 n 
+0000177495 00000 n 
+0000177643 00000 n 
+0000177791 00000 n 
+0000177939 00000 n 
+0000178087 00000 n 
+0000178235 00000 n 
+0000178383 00000 n 
+0000178531 00000 n 
+0000178679 00000 n 
+0000178827 00000 n 
+0000178975 00000 n 
+0000179123 00000 n 
+0000179271 00000 n 
+0000179419 00000 n 
+0000179567 00000 n 
+0000179715 00000 n 
+0000179863 00000 n 
+0000180011 00000 n 
+0000180159 00000 n 
+0000180307 00000 n 
+0000180455 00000 n 
+0000180603 00000 n 
+0000180751 00000 n 
+0000180899 00000 n 
+0000181047 00000 n 
+0000181195 00000 n 
+0000181343 00000 n 
+0000181491 00000 n 
+0000181639 00000 n 
+0000181787 00000 n 
+0000181935 00000 n 
+0000182083 00000 n 
+0000182231 00000 n 
+0000182379 00000 n 
+0000182527 00000 n 
+0000182676 00000 n 
+0000182825 00000 n 
+trailer
+<< /Size 103 /Root 1 0 R >>
+startxref
+182974
+%%EOF

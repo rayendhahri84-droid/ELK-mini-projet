@@ -1,0 +1,14 @@
+/* Sprint 4 — styles complémentaires Bootstrap 5 */
+body { background: #f5f6f8; color: #1f2d3d; }
+.kpi .card-body { padding: 20px 10px; }
+.kpi-value { display: block; font-size: 1.9rem; font-weight: 700; color: #1f6feb; }
+.kpi-flash { animation: kpi-flash 1s ease-out; }
+@keyframes kpi-flash {
+  0% { transform: scale(1.25); color: #198754; text-shadow: 0 0 8px rgba(25,135,84,.45); }
+  100% { transform: scale(1); }
+}
+.dropzone { border: 2px dashed #1f6feb; border-radius: 10px; background: #fff; padding: 40px 20px; text-align: center; transition: background .15s; }
+.dropzone.dragover { background: #e7f1ff; }
+pre { white-space: pre-wrap; word-break: break-word; }
+footer { margin-top: 20px; }
+@media (max-width: 576px) { .kpi-value { font-size: 1.4rem; } .dropzone { padding: 24px 12px; } }

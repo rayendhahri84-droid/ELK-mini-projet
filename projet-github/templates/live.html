@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Live Logs — ELK Monitoring{% endblock %}
+{% block content %}
+<h1 class="h3 mb-4">Module H — Live Logs</h1>
+<div class="d-flex align-items-center gap-2 mb-3">
+  <span class="badge bg-success" id="live-status">Connecté</span>
+  <button class="btn btn-sm btn-outline-primary" id="live-pause">Pause</button>
+  <select class="form-select form-select-sm w-auto" id="live-level"><option value="">Tous niveaux</option><option>INFO</option><option>WARN</option><option>ERROR</option></select>
+  <span class="small text-muted" id="live-count">0 logs reçus</span>
+</div>
+<div class="card"><div class="card-body">
+  <table class="table table-sm"><thead><tr><th>Date</th><th>Niveau</th><th>Service</th><th>Message</th></tr></thead>
+  <tbody id="live-rows"><tr><td colspan="4" class="text-muted">En attente de logs…</td></tr></tbody></table>
+</div></div>
+{% endblock %}
+{% block scripts %}<script>setupLive();</script>{% endblock %}

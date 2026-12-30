@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Wireframe — Recherche</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;background:#f5f6f8;color:#1f2d3d}
+header{background:#1f2d3d;color:#fff;padding:14px 24px}nav a{color:#fff;margin-left:16px;text-decoration:none}
+main{display:grid;grid-template-columns:240px 1fr;gap:16px;padding:24px}
+.filters,.results,.detail{background:#fff;border:1px solid #d7dce3;border-radius:8px;padding:16px}
+.filters label{display:block;margin:12px 0 4px;font-size:13px}.filters input,.filters select{width:100%;padding:8px}
+button{background:#1f6feb;color:#fff;border:0;padding:8px 14px;border-radius:6px;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #d7dce3;padding:8px;text-align:left}th{background:#eef1f5}
+.detail{margin-top:16px}code{background:#eef1f5;padding:2px 6px;border-radius:4px}
+</style></head>
+<body>
+<header><strong>ELK Monitoring</strong><nav><a href="index.html">Accueil</a><a href="02-upload.html">Upload</a><a href="03-recherche.html">Recherche</a><a href="04-historique.html">Historique</a><a href="05-alertes.html">Alertes</a></nav></header>
+<main>
+<aside class="filters">
+<h3>Filtres</h3>
+<label>Texte libre</label><input placeholder="ex. timeout">
+<label>Niveau</label><select><option>Tous</option><option>INFO</option><option>WARN</option><option>ERROR</option></select>
+<label>Service</label><select><option>Tous</option><option>payment-api</option><option>checkout</option><option>cart-api</option></select>
+<label>Du</label><input type="date"><label>Au</label><input type="date">
+<button>Rechercher</button><button>Réinitialiser</button>
+</aside>
+<section>
+<div class="results">
+<h3>Résultats — 42 logs trouvés</h3>
+<table><thead><tr><th>Date</th><th>Niveau</th><th>Service</th><th>Message</th><th></th></tr></thead><tbody>
+<tr><td>14:32:10</td><td>ERROR</td><td>payment-api</td><td>Payment declined for order 48213</td><td><button>Détail</button></td></tr>
+<tr><td>14:31:44</td><td>WARN</td><td>cart-api</td><td>Cart abandoned by user 1029</td><td><button>Détail</button></td></tr>
+</tbody></table>
+<p><small>Pagination : 1 2 3 … 9 — 50 résultats par page — Tri : date ↓ — <a href="#">Exporter CSV</a></small></p>
+</div>
+<div class="detail">
+<h3>Détail du log <code>ORD-48213</code></h3>
+<pre>{
+  "@timestamp": "2026-10-27T14:32:10Z",
+  "level": "ERROR",
+  "service": "payment-api",
+  "message": "Payment declined for order 48213",
+  "status_code": 500,
+  "response_time_ms": 812,
+  "fraud_score": 0.12
+}</pre>
+</div>
+</section>
+</main>
+</body></html>

@@ -1,0 +1,1 @@
+{"type":"index-pattern","id":"logs-*","attributes":{"title":"logs-*","timeFieldName":"@timestamp","fields":"[]"},"references":[],"migrationVersion":{"index-pattern":"8.13.4"},"coreMigrationVersion":"8.13.4","updated_at":"2026-11-26T00:00:00.000Z"}

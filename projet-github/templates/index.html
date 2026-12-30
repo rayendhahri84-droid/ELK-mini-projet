@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Accueil — ELK Monitoring{% endblock %}
+{% block content %}
+<h1 class="h3 mb-4">Tableau de bord</h1>
+
+<div class="row g-3" id="kpis">
+  <div class="col-6 col-lg-3"><div class="card kpi"><div class="card-body text-center"><span class="kpi-value" id="kpi-total">…</span><div class="small text-muted">Total des logs</div></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card kpi"><div class="card-body text-center"><span class="kpi-value" id="kpi-today">…</span><div class="small text-muted">Logs du jour</div></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card kpi"><div class="card-body text-center"><span class="kpi-value text-danger" id="kpi-error">…</span><div class="small text-muted">Logs en erreur</div></div></div></div>
+  <div class="col-6 col-lg-3"><div class="card kpi"><div class="card-body text-center"><span class="kpi-value" id="kpi-files">…</span><div class="small text-muted">Fichiers uploadés</div></div></div></div>
+</div>
+
+<div class="row g-3 mt-1">
+  <div class="col-lg-8"><div class="card"><div class="card-body"><h2 class="h6">Volume de logs (7 jours)</h2><canvas id="chart-volume" height="90"></canvas></div></div></div>
+  <div class="col-lg-4"><div class="card"><div class="card-body"><h2 class="h6">Répartition par niveau</h2><canvas id="chart-levels" height="180"></canvas></div></div></div>
+</div>
+
+<div class="card mt-3">
+  <div class="card-body">
+    <div class="d-flex justify-content-between align-items-center"><h2 class="h6 mb-0">Derniers logs</h2><a href="{{ url_for('pages.search') }}" class="small">Voir tout</a></div>
+    <div class="table-responsive">
+      <table class="table table-sm table-hover mt-2">
+        <thead><tr><th>Date</th><th>Niveau</th><th>Service</th><th>Message</th></tr></thead>
+        <tbody id="recent-logs"><tr><td colspan="4" class="text-muted">Chargement…</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="card mt-3">
+  <div class="card-body d-flex justify-content-between align-items-center">
+    <div><h2 class="h6 mb-1">Dashboard Kibana</h2><p class="small text-muted mb-0">3 visualisations : volume, erreurs par service, fraude.</p></div>
+    <a href="{{ url_for('pages.kibana') }}" class="btn btn-primary">Ouvrir</a>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script>loadDashboard();</script>{% endblock %}

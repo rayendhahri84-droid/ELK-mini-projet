@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Alertes — ELK Monitoring{% endblock %}
+{% block content %}
+<h1 class="h3 mb-4">Module G — Alerting</h1>
+<div class="row">
+  <div class="col-md-6"><div class="card mb-3"><div class="card-body">
+    <h2 class="h6">Règles d'alerte</h2>
+    <table class="table table-sm"><thead><tr><th>Nom</th><th>Seuil</th><th>Fenêtre</th><th>Gravité</th><th>Active</th></tr></thead><tbody id="alert-rules"><tr><td colspan="5" class="text-muted">Chargement…</td></tr></tbody></table>
+  </div></div></div>
+  <div class="col-md-6"><div class="card mb-3"><div class="card-body">
+    <h2 class="h6">Canaux de notification</h2>
+    <p class="small mb-1">Email : <code>devops@entreprise.fr</code></p>
+    <p class="small mb-1">Webhook : <code>https://hooks.slack.com/...</code></p>
+    <p class="small mb-1">In-app : cloche de la barre de navigation (toutes les pages) + toasts</p>
+    <p class="small mb-1">Cooldown global : <code>900 s</code></p>
+    <p class="small text-muted">Le worker vérifie les règles toutes les 30 s (Sprint 5).</p>
+  </div></div></div>
+</div>
+<div class="card"><div class="card-body">
+  <h2 class="h6">Alertes déclenchées</h2>
+  <p class="small text-muted mb-2">Les nouvelles alertes apparaissent automatiquement. Clique sur <strong>Résoudre</strong> pour supprimer une alerte.</p>
+  <table class="table table-sm"><thead><tr><th>Date</th><th>Règle</th><th>Comptage</th><th>Gravité</th><th>Notification</th><th class="text-end">Action</th></tr></thead>
+  <tbody id="alert-list"><tr><td colspan="6" class="text-muted">Chargement…</td></tr></tbody></table>
+</div></div>
+{% endblock %}
+{% block scripts %}<script>loadAlerts();</script>{% endblock %}

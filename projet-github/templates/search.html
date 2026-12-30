@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Recherche — ELK Monitoring{% endblock %}
+{% block content %}
+<h1 class="h3 mb-4">Recherche et résultats</h1>
+<div class="row">
+  <div class="col-lg-3">
+    <div class="card"><div class="card-body">
+      <h2 class="h6">Filtres</h2>
+      <form id="search-form">
+        <label class="form-label mt-2">Texte libre</label>
+        <input name="q" class="form-control" placeholder="ex. timeout" list="q-suggestions" autocomplete="off">
+        <datalist id="q-suggestions"></datalist>
+        <div class="form-text">Recherche floue : tape un début de mot (ex. <code>paym</code>).</div>
+        <label class="form-label mt-2">Niveau</label>
+        <select name="level" class="form-select"><option value="">Tous</option><option>INFO</option><option>WARN</option><option>ERROR</option></select>
+        <label class="form-label mt-2">Service</label>
+        <select name="service" class="form-select"><option value="">Tous</option><option>payment-api</option><option>checkout</option><option>cart-api</option><option>catalog</option><option>auth</option><option>search-api</option></select>
+        <label class="form-label mt-2">Du</label><input type="date" name="from" class="form-control">
+        <label class="form-label mt-2">Au</label><input type="date" name="to" class="form-control">
+        <button class="btn btn-primary mt-3 w-100">Rechercher</button>
+        <button type="button" class="btn btn-outline-secondary mt-2 w-100" id="reset-search">Réinitialiser</button>
+      </form>
+    </div></div>
+  </div>
+  <div class="col-lg-9">
+    <div class="card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center">
+          <h2 class="h6 mb-0">Résultats <span class="badge bg-secondary" id="result-count">0</span></h2>
+          <button class="btn btn-sm btn-outline-success" id="export-csv">Exporter CSV</button>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-sm table-hover mt-2">
+            <thead><tr><th>Date</th><th>Niveau</th><th>Service</th><th>Message</th><th></th></tr></thead>
+            <tbody id="search-results"><tr><td colspan="5" class="text-muted">Lance une recherche…</td></tr></tbody>
+          </table>
+        </div>
+        <nav class="mt-2"><ul class="pagination pagination-sm" id="pagination"></ul></nav>
+        <p class="small text-muted" id="search-warning"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="detail-modal" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">Détail du log</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body"><pre id="detail-json" class="small bg-light p-2"></pre></div>
+</div></div></div>
+{% endblock %}
+{% block scripts %}<script>setupSearch();</script>{% endblock %}
